@@ -1,8 +1,8 @@
-# Prove su dispositivo — round 9
+# Prove su dispositivo — round 9 e 10
 
 Questa guida elenca le prove su tablet Android e su PC Windows che il proprietario deve ancora eseguire. Esegui le prove nell'ordine scritto. Ogni prova ha un ID. Alla fine, annota gli esiti nella tabella della sezione "Come riportare gli esiti".
 
-Il round 9 aggiunge la schermata Importa. Le prove della schermata Importa hanno ID `I-T` (tablet) e `I-W` (PC). Le prove T, W e B restano con lo stesso ID del round 8.
+Il round 9 aggiunge la schermata Importa. Dal round 10 si apre da Canti → + → Da PDF. Le prove della schermata Importa hanno ID `I-T` (tablet) e `I-W` (PC). Le prove T, W e B restano con lo stesso ID del round 8.
 
 Per la chiusura della fase F3 leggi anche [CHIUSURA-F3.md](CHIUSURA-F3.md) e [docs/handoff/09-PROVE-IMPORT-E-CHIUSURA-F3.md](../handoff/09-PROVE-IMPORT-E-CHIUSURA-F3.md).
 
@@ -40,10 +40,10 @@ Esegui questi passi una sola volta, prima della prima prova.
 
 ### Scaricare i file
 
-1. Apri la pull request del round 9: https://github.com/F1-Solution/AppCanzoniere/pulls
-2. Apri la scheda "Checks".
-3. Apri l'ultima esecuzione di "CI".
-4. Nella sezione "Artifacts", scarica `android-debug-apk` e `windows-debug-build`.
+1. Apri la esecuzione CI del ramo `main` del round 10: https://github.com/F1-Solution/AppCanzoniere/actions/runs/44994613635
+2. Accedi a GitHub, se la pagina lo chiede.
+3. Scorri fino alla sezione "Artifacts".
+4. Scarica `android-debug-apk` e `windows-debug-build`. I file restano disponibili fino al 20/02/2027.
 
 ### Tablet
 

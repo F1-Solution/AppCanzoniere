@@ -2,19 +2,20 @@
 
 Scopo: trovare il file giusto e sapere cosa fare adesso.
 
-Data di aggiornamento: 21/11/2026 (round 10). Stato verificato con GitHub al 20/11/2026:
-- La pull request #8 risulta già unita (stato "MERGED").
-- Il repository `F1-Solution/AppCanzoniere` è **pubblico**. Lo hai confermato il 20/11/2026. Resta da decidere la sede delle release Windows (vedi `01`).
-- Il branch `main` **non ha protezione**. GitHub permette quindi di unire anche con controlli rossi.
+Data di aggiornamento: 01/12/2026. Stato verificato con GitHub il 01/12/2026:
+- La pull request #8 è unita. La pull request #11 (round 10) è unita nel `main` il 22/11/2026.
+- La CI del `main` per il merge del round 10 è verde: https://github.com/F1-Solution/AppCanzoniere/actions/runs/44994613635. Da qui si scaricano `android-debug-apk` e `windows-debug-build`, disponibili fino al 20/02/2027.
+- Il repository `F1-Solution/AppCanzoniere` è **pubblico**. Resta da decidere la sede delle release Windows (vedi `01`).
+- Il branch `main` **non ha protezione** (GitHub: "Branch not protected"). GitHub permette quindi di unire anche con controlli rossi.
 - La build Android in locale non è stata provata in questa verifica.
 
 ## Tabella dei file
 
 | N. | File | Cosa fai | Quando | Cosa blocca | Stato |
 |---|---|---|---|---|---|
-| 01 | [01-DECISIONI-DA-CONFERMARE.md](01-DECISIONI-DA-CONFERMARE.md) | Nulla da fare per DEC 36-38 e U-1..U-8: confermate il 21/11/2026 (U-7 no, ingresso già spostato). Restano D10-D13. | D10 entro il 28/02/2027. | D10-D13 bloccano F11-F15. | fatto (round 10) |
+| 01 | [01-DECISIONI-DA-CONFERMARE.md](01-DECISIONI-DA-CONFERMARE.md) | Nulla da fare per DEC 36-38 e U-1..U-8: confermate il 21/11/2026 (U-7 no, ingresso già spostato). Restano D10-D13. | D10 entro il 28/02/2027. | D10-D13 bloccano F11-F15. | fatto (round 10). Restano D10-D13 |
 | 02 | [PROVE-SU-DISPOSITIVO.md](../verifiche/PROVE-SU-DISPOSITIVO.md) | Esegui le prove su tablet (T1-T7, I-T1..I-T10), PC (W1-W7, I-W1..I-W6) e la misura B1. | Adesso. Passi nel file `09`. | Chiusura della fase F3 (traccia B entro il 17/01/2027, traccia A entro il 24/01/2027). | da fare |
-| 03 | [03-REVISIONE-E-UNIONE-PR.md](03-REVISIONE-E-UNIONE-PR.md) | Rivedi e unisci una pull request su GitHub. | Ogni volta che una PR di round è pronta. | Unione di ogni PR. Regola: solo con CI verde. | fatto per la PR #8; ripeti per le PR future |
+| 03 | [03-REVISIONE-E-UNIONE-PR.md](03-REVISIONE-E-UNIONE-PR.md) | Rivedi e unisci una pull request su GitHub. | Ogni volta che una PR di round è pronta. | Unione di ogni PR. Regola: solo con CI verde. | fatto per la PR #8 e per la PR #11; ripeti per le PR future |
 | 04 | [04-GATE-0.md](04-GATE-0.md) | Fai le interviste e la validazione commerciale. | Adesso. Il Gate 0 scade il 31/01/2027. | Decisione "procedo" o "mi fermo" (Gate 0). | da fare |
 | 05 | [05-GITHUB-E-MACCHINA-LOCALE.md](05-GITHUB-E-MACCHINA-LOCALE.md) | Proteggi `main`, controlla i minuti Actions, ripara i workload MAUI. | Adesso. | Chiusura di F1. Costi CI per F5 e F13. | da fare |
 | 06 | [06-ACQUISTI-E-MATERIALI.md](06-ACQUISTI-E-MATERIALI.md) | Compra tablet e pedale. Procura libretti, canti e calendari. | Tablet e pedale adesso. Il resto secondo la fase. | Prove di F3, F6, F8, F9. | da fare |
@@ -23,18 +24,19 @@ Data di aggiornamento: 21/11/2026 (round 10). Stato verificato con GitHub al 20/
 | 09 | [09-PROVE-IMPORT-E-CHIUSURA-F3.md](09-PROVE-IMPORT-E-CHIUSURA-F3.md) | Esegui le prove della schermata Importa (si apre da Canti → + → Da PDF) e la misura dei 10 libretti. Compila la scheda di chiusura. | Adesso, dopo `11`. | Chiusura di F3. Senza i tuoi esiti F3 resta "in corso". | da fare |
 | 10 | [10-CONFRONTO-VISIVO-IMPORTA.md](10-CONFRONTO-VISIVO-IMPORTA.md) | Confronti la schermata Importa reale con la proposta visiva, su PC e tablet. | Mentre fai le prove del `09`. | Il lavoro visivo successivo (regola del progetto: serve la tua conferma). | da fare |
 | 11 | [11-PULIZIA-PC-DI-SVILUPPO.md](11-PULIZIA-PC-DI-SVILUPPO.md) | Svuoti la libreria di prova sul PC di sviluppo (circa 150 canti di sviluppo). | Prima del `09`. | Nulla. Serve solo a partire da una libreria pulita. | da fare |
+| 12 | [12-COLLAUDO-E-PERCORSO-FINO-AL-LANCIO.md](12-COLLAUDO-E-PERCORSO-FINO-AL-LANCIO.md) | Percorso passo per passo per chiudere F3, compiti in parallelo e calendario di tutte le fasi fino al lancio. | Adesso. Segui la Parte A. | Chiusura di F3 (24/01/2027 per la traccia A). | da fare |
 
 Nota: i file 04, 07 e 08 sono scritti da un altro agente con questi nomi. Il file 02 non è un file di questa cartella: la riga 02 porta alla prova già scritta in `verifiche`.
 
-Nota sul file 12. Non è stato creato. Il controllo della rete di ML Kit (R9-21) richiede una cattura del traffico. Un controllo a mano sul tablet non dà un risultato affidabile. È un compito dell'agente in un round successivo.
+Nota sul controllo della rete di ML Kit (R9-21). È stato fatto nel round 10 con una cattura della CI. Non è più un compito del proprietario.
 
 ## Ordine consigliato
 
-1. **Adesso, in quest'ordine:** `11`, `09` (con `10` in parallelo), `03` (se la PR del round 10 è pronta), `05`.
+1. **Adesso, in quest'ordine:** `12` (Parte A), `11`, `09` (con `10` in parallelo), `03` (se la PR del round è pronta), `05`.
 2. **Adesso, in parallelo:** `04` e `06`.
 3. **Prima delle fasi future:** `07` e `08`.
 
-Il file `03` è già stato eseguito per la PR #8. Serve di nuovo per le PR dei round futuri.
+Il file `03` è già stato eseguito per la PR #8 e per la PR #11. Serve di nuovo per le PR dei round futuri.
 
 ## Come riportare gli esiti
 
