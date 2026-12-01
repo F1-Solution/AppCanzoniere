@@ -1,6 +1,7 @@
 # 01 — Ricerca di mercato: app canzoniere con accordi, scalette e modalità palco
 
 Data della ricerca: 10 novembre 2026. Tutte le fonti sono state consultate in questa data, salvo diversa indicazione.
+**Revisione del 01/12/2026:** riverificate le schede di Corus e Canta e Cammina 2.0 e aggiunta la scheda di Strofa (righe nelle tabelle 1.1 e 1.2, paragrafi in §1.3, sezione §1.4 "Impatto sul posizionamento"). Fonti nuove o riconsultate il 01/12/2026: [S36], [S39], [S82].
 Perimetro: dati di mercato e tendenze. Modello di business, posizionamento strategico e go-to-market sono affidati al Business Strategist e qui non vengono trattati.
 
 ## Come leggere il documento
@@ -29,6 +30,7 @@ Nota di metodo sui download: le pagine di Google Play non sono leggibili dagli s
 | **forScore** | Solo Apple: iPad, iPhone, Mac, Vision Pro [S16] | Acquisto unico (importo non mostrato sul sito [NON REPERITO]); forScore Pro 14,99 $/anno, pass di 30 giorni a 2,99 $ [S17, B] | n/d (solo iOS) | Lettore di PDF e spartiti, non ChordPro. Assente su Android e Windows |
 | **MobileSheets** (Zubersoft) | Android, Windows, iOS/Mac, e-ink [S18] | A pagamento; versione di prova gratuita limitata a 8 canti senza sync; licenza per piattaforma [S18b, A]. Importi [NON REPERITO] | 325K installazioni, 4,69★ su 5,5K, aggiornata il 27/09/2026 [S24, B] | Orientato ai PDF; nel forum ci sono discussioni su import ChordPro non riusciti [S7, C] |
 | **BandHelper** / **Set List Maker** (Arlo Leach) | iOS, Android, Mac, Web | BandHelper in abbonamento: Solo da 2,25 $/mese (16 $/anno) a 3,75 $/mese; gruppi 2-5 utenti da 4 $ a 8 $ al mese [S19, A]. Set List Maker: 19,99 $ su iOS, non più sviluppato [S19b, B] | [NON REPERITO] | Molto completo ma complesso; pensato per band professionali |
+| **Strofa** (F. Iversen, Norvegia) | iPhone, iPad, Mac (Apple Silicon, "non verificata per macOS"), Vision [S82, A] | Download gratuito, uso solo con abbonamento: prova di 7 giorni, poi Pro 49 NOK/mese o 499 NOK/anno [S82, A]. Importo in euro [NON REPERITO] | 4,5★ su 6 valutazioni (App Store Norvegia); versione 1.3.9 del 1 novembre (anno non mostrato, copyright 2026) [S82, A] | Songbook ChordPro "per il palco" per band: trasposizione, capo, scalette con pedali (AirTurn, MIDI), condivisione dal vivo con la band, base musicale, strumenti AI per pulire gli import, import da SongBook Pro e PraiseCharts. Interfaccia in inglese, francese, tedesco, norvegese, spagnolo; **non in italiano** [S82, A]. Solo Apple e a pagamento: non tocca il nostro mercato |
 | **OpenSong** | Windows, Mac, Linux (desktop) | Gratuito, open source GPLv2 [S25, B] | n/d | Ultimo aggiornamento rilevato nel settembre 2024; documentazione scarsa secondo gli utenti [S25, B] |
 | **Worship Extreme / WorshipTools Presenter** | Desktop (proiezione) | Le fonti non concordano: Capterra indica Free, Pro a 19 $ e Pro Plus a 29 $ per utente al mese; altre fonti riportano 79,99 $ [S26, C] | n/d | Software di proiezione dei testi, non un leggio per musicisti. È un concorrente indiretto |
 
@@ -43,10 +45,10 @@ Nota di metodo sui download: le pagine di Google Play non sono leggibili dagli s
 | **Canti Cristiani** (A. Alia) | Android, iOS | Gratuita | 9,3K installazioni [S33, B] | Testi, preferiti, Bibbia; accordi e trasposizione non menzionati |
 | **Canti Liturgici** (org.nativescript) | Android | Gratuita | 4K installazioni, circa 605 utenti attivi al mese (stima AppGoblin) [S34, B] | "Per rinnovare i libretti"; accordi non menzionati |
 | **Canti Liturgici per la Messa** (G. Pusceddu) | Solo iOS/macOS | Gratuita | Troppo poche valutazioni per essere mostrate [S35, A] | Canzoniere per la Messa |
-| **Canta e Cammina 2.0** (G. D'Intino) | Solo iOS/iPadOS | Gratuita | 4,8★ su 24 valutazioni [S36, A] | Il più vicino alla nostra direzione: trasposizione, scorrimento automatico, **scalette condivisibili con QR**, canti personali. Solo Apple, notazione inglese |
+| **Canta e Cammina 2.0** (G. D'Intino) | Solo Apple: iPhone, iPad, Mac (Apple Silicon, "non verificata per macOS"), Vision; iOS/iPadOS 16.4 o successivo [S36, A] | Gratuita, nessun acquisto in app mostrato [S36, A]. Pubblicità [DA VERIFICARE] | 4,8★ su 24 valutazioni; versione 1.4 del 17 giugno (anno non mostrato; la versione precedente è del 14/11/2025, quindi 2026 [STIMA]) [S36, A] | Il più vicino alla nostra direzione: canti delle messe parrocchiali con accordi, trasposizione, diteggiature, scorrimento automatico, **scalette condivisibili con QR**, canti personali, note, widget. Italiano e inglese; notazione inglese; sviluppatore singolo. Funzionamento offline, import da PDF, calendario liturgico [DA VERIFICARE] |
 | **Repertorio Canti Liturgici** (A. Panizzi) | Android | Gratuita | 1,7K installazioni [S37, B] | — |
 | **Canzoniere Italiano Pro** (S. Manti) | Android | A pagamento | 3,6K installazioni [S38, B] | Pop italiano con accordi e scorrimento automatico. Non liturgico |
-| **Corus** (YMSoft, Costa Rica) | Android | Freemium (Pro/Premium; il Premium copre tutto il coro) | 274 installazioni [S39, B] | Mercato ispanico: suggerimenti di canti per momento della Messa in base alle letture, accordi, coordinamento del coro. È un **segnale** dell'idea "liturgia + coro", non un concorrente in Italia |
+| **Corus** (YMSoft, Costa Rica) | Android [S39, B]; iOS [DA VERIFICARE] | Gratuita con acquisti in app (Pro/Premium; il Premium copre tutto il coro) [S39, B]. Importi [NON REPERITO] | 317+ installazioni, nessuna valutazione, aggiornata il 16/11/2026 (01/12/2026; il 10/11 erano 274 installazioni) [S39, B] | Mercato ispanico (bandiera Costa Rica; lingue [DA VERIFICARE]): suggerimenti di canti per la domenica in base alle letture, letture, basi audio, testi con accordi, coordinamento del coro. È un **segnale** dell'idea "liturgia + coro", non un concorrente in Italia |
 | **Canto App** (Cuba, mercato ispanico) | Android, iOS | **Abbonamento 30 $/anno** [S40, B] | [NON REPERITO] | Registrazioni e spartiti liturgici. Prova che una nicchia cattolica accetta un abbonamento, anche se in un contesto molto diverso |
 | **NuoviConvertiti.com** (sito) | Web | Gratuito; donazioni, AdSense, sponsor, shop, corsi [S41, A] | "Migliaia di accordi" (numero esatto non indicato) | Canti cristiani con **trasposizione istantanea e "modalità live" per la domenica**, playlist e caricamento di canti da parte degli utenti. È il concorrente gratuito più diretto sul web italiano |
 | **Animatamente.net**, **SpazioAccordi.it** (158 canti liturgici), **Diamogustoallavita.it** (oltre 250 canti in PDF), **famigliedellavisitazione.it** (schede PDF con capotasto e trasposizione per tastiera) | Web | Gratuiti | — | [S42, B] |
@@ -57,6 +59,37 @@ Nota di metodo sui download: le pagine di Google Play non sono leggibili dagli s
 - [DATO] Le due app italiane più vicine alla nostra direzione (scalette, trasposizione) sono solo iOS (Canta e Cammina) oppure legate a un movimento (Canzoniere Scout) [S31, S36].
 - [DATO] Le app di movimento (Neocatecumenali, CL, Scout) coprono repertori chiusi e hanno una distribuzione propria.
 - [NON REPERITO] Non ho trovato in Italia un'app che unisca un catalogo liturgico ampio, accordi in ChordPro, trasposizione, notazione Do-Re-Mi, scalette per momenti della Messa e supporto a Windows.
+
+### 1.3 Schede di approfondimento (verifica del 01/12/2026)
+
+**Corus.** [DATO] La pagina Google Play non è leggibile con gli strumenti usati. I dati vengono da AppGoblin: sviluppatore YMSoft, gratuita con acquisti in app, categoria Musica e audio, 317+ installazioni, 0 valutazioni, ultimo aggiornamento 16/11/2026 [S39, B]. La descrizione cita suggerimenti di canti per la domenica, letture, basi audio, testi con accordi e strumenti per il coro [S39, B]. Lingua, prezzi e piattaforme diverse da Android: [DA VERIFICARE].
+
+**Strofa.** [DATO] App per musicisti da palco, sviluppatore singolo norvegese. Scaricabile gratis, ma serve un abbonamento dopo 7 giorni di prova (49 NOK al mese, 499 NOK all'anno). Ha ChordPro, trasposizione, scalette con pedali, condivisione con la band, strumenti AI per l'import, agenda dei concerti e contratti. Solo Apple (iPhone, iPad, Mac, Vision). Non ha l'italiano. 4,5★ su 6 valutazioni [S82, A]. Nessun elemento liturgico. Download: [NON REPERITO].
+
+**Canta e Cammina 2.0.** [DATO] Gratuita, solo Apple, sviluppatore singolo, 8,7 MB, italiano e inglese. Offre i canti delle messe parrocchiali con accordi, trasposizione, scorrimento automatico, scalette condivise con QR, canti personali (dalla versione 1.4) e widget. Il repertorio è curato dallo sviluppatore, che ritira i canti se i titolari dei diritti revocano il permesso (versione 1.1.1, 23/05/2024) [S36, A]. La notazione è inglese. Nessuna pagina Android o Windows trovata [DA VERIFICARE su Google Play e Microsoft Store].
+
+### 1.4 Impatto sul posizionamento (01/12/2026)
+
+Confronto con la v1 prevista (docs/FASI.md §0): Android e Windows insieme, uso offline, calendario liturgico romano italiano calcolato sul dispositivo con soli riferimenti alle letture, import di canzonieri PDF, ChordPro con trasposizione e notazione Do-Re-Mi, tre modalità Libreria/Scaletta/Liturgia, gratis con pubblicità mai sui canti e sulle scalette, Pro a 4,99 €.
+
+| Differenziatore | Canta e Cammina 2.0 | Corus | Strofa | Esito |
+|---|---|---|---|---|
+| Android + Windows | No (solo Apple) | Android sì; Windows [DA VERIFICARE] | No (solo Apple) | **Resta** |
+| Uso offline | [DA VERIFICARE] | [DA VERIFICARE] | [DA VERIFICARE] | Non confrontabile |
+| Calendario liturgico italiano calcolato | No (categorie e ricerca) | Suggerimenti per la domenica, lingua ispanica [DA VERIFICARE] | No | **Resta** per l'Italia; l'idea non è più unica |
+| Import da PDF | Non dichiarato | Non dichiarato | Import da altre app e AI per pulire i file; PDF di canzonieri [DA VERIFICARE] | **Resta** |
+| ChordPro con trasposizione | Trasposizione sì; ChordPro [DA VERIFICARE] | Accordi sì | Sì | **Si indebolisce**: è una funzione di base |
+| Notazione Do-Re-Mi | No (inglese) | [DA VERIFICARE] | No | **Resta** |
+| Scalette condivise | Sì, con QR | Coordinamento del coro | Sì, dal vivo | **Si indebolisce** |
+| Gratis, senza pubblicità sui canti | Gratuita | Freemium | A pagamento | Alla pari con Canta e Cammina |
+| Prezzo Pro 4,99 € | Gratuita | Acquisti in app, importi [NON REPERITO] | 49 NOK al mese (circa 4,3 €/mese, [STIMA] al cambio di fine 2026 da verificare) | Competitivo; il prezzo di Strofa è mensile |
+
+**Il posizionamento cambia?** No nella sostanza, sì nel tono. [STIMA] La proposta "canzoniere liturgico italiano su Android e Windows" resta aperta, perché nessuna delle tre app serve queste piattaforme in italiano con calendario liturgico. Cambiano però tre cose:
+1. Canta e Cammina 2.0 copre già su iPad canti parrocchiali, trasposizione e scaletta condivisa gratis. Chi ha un iPad ha già una risposta. Non dobbiamo vendere "trasposizione + scaletta condivisa" come novità: sono requisiti minimi.
+2. Corus mostra che "suggerimenti per la domenica + accordi + coro" esiste già come prodotto. Oggi è piccolo (317+ installazioni) e ispanico. Il rischio è che entri in Italia o che altri lo copino. La nostra difesa è il calendario romano italiano calcolato sul dispositivo e usabile offline.
+3. Strofa non è un concorrente diretto (musica da palco, abbonamento, senza italiano). Conferma che ChordPro + pedali + AI per l'import è un'area attiva e che l'abbonamento mensile è accettato a prezzi simili al nostro Pro.
+
+**Differenziatori che restano:** Android e Windows insieme; calendario liturgico italiano calcolato sul dispositivo; import di canzonieri PDF; notazione Do-Re-Mi; modalità Liturgia. **Differenziatori che si indeboliscono:** ChordPro con trasposizione e scalette condivise. **Azioni consigliate:** valutare il confronto diretto con Canta e Cammina (iPad) nella comunicazione; evitare di promettere un catalogo di canti protetti, dato che lo sviluppatore di Canta e Cammina ha già ritirato canti per diritti scaduti; verificare su Google Play se Canta e Cammina o Corus hanno una versione Android o Windows in italiano.
 
 ---
 
@@ -291,3 +324,4 @@ Tutte consultate il 10/11/2026.
 - [S79] Psallite! n. 28: https://psallite.net/rivista/wp-content/uploads/2026/04/psallite28-01-editoriale-parisi-paniccia-1.pdf ; Bandcamp: https://psallite.bandcamp.com
 - [S80] Neventum — Koinè: https://www.neventum.com/tradeshows/koine ; TradeFairDates: https://www.tradefairdates.com/Koin-amp-M8214/Vicenza.html
 - [S81] AirTurn — SongbookPro: https://www.airturn.com/apps/songbookpro
+- [S82] App Store (Norvegia) — Strofa, consultata il 01/12/2026: https://apps.apple.com/no/app/strofa/id6776439374

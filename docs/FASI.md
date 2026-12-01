@@ -1,6 +1,6 @@
 # AppCanzoniere — Piano per fasi (ripartenza)
 
-Data: 11 novembre 2026 (sostituisce la versione del 10/11/2026) · Commit di partenza: `c5ce11c` · Repo: `F1-Solution/AppCanzoniere` (privato, già `origin`)
+Data: 11 novembre 2026 (sostituisce la versione del 10/11/2026) · Revisione del 01/12/2026: 10 ore a settimana in tutto e nuove date (DEC 2, §1.2, §10), nome pubblico in D10, piano commerciale in allineamento (§0.1), stati delle fasi allineati a `ROADMAP.md` · Commit di partenza: `c5ce11c` · Repo: `F1-Solution/AppCanzoniere` (privato, già `origin`)
 
 **Fonti e sigle**
 - **[PROMPT]** `docs/PROMPT-INIZIALE.md` — richieste originali del proprietario.
@@ -9,9 +9,10 @@ Data: 11 novembre 2026 (sostituisce la versione del 10/11/2026) · Commit di par
 - **[PC §x]** `docs/business/05-PIANO-COMMERCIALE.md` — gate, requisiti R-xx (§10), decisioni Dx (§11).
 - **[UX-A]**, **[UX-B]**, **[UX-C]** `docs/design/ux/UX-*.md` e **[UX]** `CONFRONTO-UX.md`.
 - **[UI-1]** Leggio, **[UI-2]** Palco, **[UI-3]** Spartito, **[UI-4]** Vetrata, **[UI-5]** Analogico in `docs/design/ui/`, e **[UI]** `CONFRONTO-UI.md`.
-- **[DEC n]** decisione n del proprietario dell'11/11/2026 (§0).
+- **[DEC n]** decisione n del proprietario dell'11/11/2026 (§0). DEC 2 è cambiata il 29/11/2026.
+- **[PORT]** richieste R1-R4 della sessione Portfolio del 29/11/2026, approvate dal proprietario il 01/12/2026, e la sua strategia di marketing (§3.3, §5.1). Sono fuori da questo repository.
 
-**Avvertenza.** Questo piano segue le decisioni del proprietario dell'11/11/2026, che prevalgono su ogni raccomandazione di [PC], [UX] e [UI]. Le parti marcate **[IPOTESI]** sono scelte di questo documento da confermare. **[DA VERIFICARE]** e i codici **V-xx** (§6) indicano ciò che va controllato fuori dal repository: store, reti pubblicitarie, GitHub, commercialista, legale. Questo documento non li risolve.
+**Avvertenza.** Questo piano segue le decisioni del proprietario dell'11/11/2026, del 29/11/2026 e del 01/12/2026, che prevalgono su ogni raccomandazione di [PC], [UX] e [UI]. Le parti marcate **[IPOTESI]** sono scelte di questo documento da confermare. **[DA VERIFICARE]** e i codici **V-xx** (§6) indicano ciò che va controllato fuori dal repository: store, reti pubblicitarie, GitHub, commercialista, legale. Questo documento non li risolve.
 
 ---
 
@@ -20,7 +21,7 @@ Data: 11 novembre 2026 (sostituisce la versione del 10/11/2026) · Commit di par
 | # | Decisione | Effetto sul piano |
 |---|---|---|
 | DEC 1 | Obiettivo: servizio ai cori che si autofinanzia, con opzione commerciale verso parrocchie e diocesi (= D1 (b) di [PC]) | v1 con ricavi propri dal lancio; Piano Coro e licenza diocesana restano fasi condizionate (F17) |
-| DEC 2 | Più di 15 ore a settimana (D4) | Circa 2 round a settimana fino al 31/01/2027 (con il Gate 0), poi circa 3 (§2.2) |
+| DEC 2 | **10 ore a settimana in tutto** per questa app, comprese le ore del Gate 0 (≈ 80 h fino al 31/01/2027) e del marketing; un'ora del proprietario vale **50 €**. Decisione del 29/11/2026 [PORT]: sostituisce "più di 15 ore a settimana" (D4) dell'11/11/2026 | Circa 1-2 round in tutto fino al 31/01/2027, circa 1,5 round a settimana da febbraio a luglio 2027, circa 1 da settembre 2027 (§2.2). Lancio entro il 26/03/2028 invece del 21/11/2027 (§1.2) |
 | DEC 3 | Perimetro v1 ridotto rispetto al prompt: niente backend, account, catalogo pubblico, accordi via AI, riconoscimento audio, scraping, sync multi-cloud (D2, D7) | Il backend resta congelato; i client esterni escono dal codice. Le sezioni "perimetro originale" del piano di ieri sono tolte |
 | DEC 4 | Android **e** Windows insieme fin da subito (D9) | Due piattaforme in ogni fase con UI; job Windows in CI da F1 |
 | DEC 5 | Round tecnici e Gate 0 in parallelo; validazione anche con l'app in mano ai cori (D3) | Nuovo **Gate Anteprima** con l'app installata ai cori (F14) |
@@ -35,21 +36,28 @@ Data: 11 novembre 2026 (sostituisce la versione del 10/11/2026) · Commit di par
 | DEC 14 | Design: la **taste-skill** si usa da qui in avanti per specificare token e componenti (da installare a cura del proprietario); le proposte esistenti non si rifanno | F4 |
 | DEC 15 | Metodo: da F1 rami con pull request, unione solo con CI verde; 2-3 sotto-agenti alla volta (Haiku documentazione, Sonnet codice, Opus ragionamento, Opus xhigh review); sviluppo guidato dai test; test e pubblicazione tramite CI | §2 |
 
-**Decisioni ancora aperte** (numerazione di [PC §11]): **D10** nome, `ApplicationId`, tipo di account Play e account Partner Center (entro il 28/02/2027); **D11** parere legale, ora più ampio (pubblicità, consenso, acquisti, minori); **D12** codice aperto o chiuso, che ora decide anche **dove si pubblicano le release Windows del pilota** (un repo privato non le rende scaricabili ai cori, V-08); **D13** forma fiscale, ora **prima del lancio**; D14-D16 restano dopo la v1.
+**Decisioni ancora aperte** (numerazione di [PC §11]): **D10** resta aperta solo per il tipo di account Play e l'account Partner Center (entro il 28/02/2027). Nome e `ApplicationId` sono decisi [PORT]:
+- Nome pubblico: **Accordiamo**, scelto dal proprietario il 29/11/2026. La scelta vale salvo i controlli formali dei marchi, che la sessione Portfolio fa a dicembre 2026.
+- "Canzoniere" va solo nel sottotitolo degli store (per esempio "Accordiamo · canzoniere coro").
+- Domini: `accordiamo.it`, più `.com` e `.app`.
+- `ApplicationId`: `it.accordiamo.app`, scelto dal proprietario il 01/12/2026. Si imposta nel progetto MAUI in F13, o prima se il controllo dei marchi è chiuso; mai prima di quel controllo. Dopo la prima pubblicazione su Google Play non si può più cambiare.
+- "AppCanzoniere" resta il nome di lavoro di codice, soluzione e repository.
+
+Restano aperte anche: **D11** parere legale, ora più ampio (pubblicità, consenso, acquisti, minori); **D12** codice aperto o chiuso, che ora decide anche **dove si pubblicano le release Windows del pilota** (un repo privato non le rende scaricabili ai cori, V-08); **D13** forma fiscale, ora **prima del lancio**; D14-D16 restano dopo la v1.
 
 ### 0.1 Punti in cui le decisioni si discostano dal piano commerciale
 
 | Tema | Piano commerciale [PC] | Decisione | Conseguenze |
 |---|---|---|---|
-| Pubblicità | Esclusa per sempre ([PC §4.2] "regole permanenti"; R-27: nessun SDK di pubblicità) | Banner e annuncio all'apertura (DEC 10-11) | Scheda "Sicurezza dei dati" non più "nessun dato raccolto"; informativa privacy e consenso nel SEE (V-06); parere legale più ampio; rischio di annunci inadatti al contesto liturgico e di freddezza delle diocesi, che sono il canale principale [PC §7]; le pubblicità richiedono rete, l'app no: in chiesa senza campo l'incasso è nullo |
+| Pubblicità | Esclusa per sempre ([PC §4.2] "regole permanenti"; R-27: nessun SDK di pubblicità) | Banner e annuncio all'apertura (DEC 10-11) | Il 01/12/2026 il proprietario conferma che DEC 10-11 prevalgono su [PC]. Promessa pubblica: "mai pubblicità sul canto né durante la scaletta" [PORT]. [PC] (`docs/business/05-PIANO-COMMERCIALE.md`) è in corso di allineamento a DEC 10-11. Scheda "Sicurezza dei dati" non più "nessun dato raccolto"; informativa privacy e consenso nel SEE (V-06); parere legale più ampio; rischio di annunci inadatti al contesto liturgico e di freddezza delle diocesi, che sono il canale principale [PC §7]; le pubblicità richiedono rete, l'app no: in chiesa senza campo l'incasso è nullo |
 | Pagamenti e partita IVA | Nessuna libreria di pagamento in v1 (R-24); nessuna partita IVA e nessuna spesa ricorrente prima del Gate 2 (D13) | Acquisti in app e pubblicità al lancio (DEC 10) | Profilo pagamenti su Play e Partner Center; probabile partita IVA **prima del lancio** e commercialista annuale (circa 600 €/anno secondo [PC §8.1]) già dall'Anno 1 [DA VERIFICARE, V-05]; probabile dichiarazione di "trader" (DSA) con nome, indirizzo e telefono pubblici su entrambi gli store [PC rischio 9]. Lo scenario prudente del conto economico di [PC §8] peggiora: va ricalcolato (non in questo documento) |
-| Pro | 7,99 € dopo il Gate 2 (2029), solo funzioni nuove, mai un limite | 4,99 € una tantum al lancio, toglie la pubblicità | Nessuna funzione è bloccata: "suonare sarà sempre gratis" resta vero se la pubblicità non tocca mai canto e Palco. Senza account il Pro **vale per un solo store**: chi lo compra su Android lo ricompra su Windows. Il prezzo di eventuali funzioni a pagamento future (F18) va deciso di nuovo |
+| Pro | 7,99 € dopo il Gate 2 (2029), solo funzioni nuove, mai un limite | 4,99 € una tantum al lancio, toglie la pubblicità | Il 01/12/2026 il proprietario conferma DEC 10: pubblicità più donazioni, Pro a 4,99 € una tantum. [PC] (`docs/business/05-PIANO-COMMERCIALE.md`) è in corso di allineamento a DEC 10-11. Nessuna funzione è bloccata: "suonare sarà sempre gratis" resta vero se la pubblicità non tocca mai canto e Palco. Senza account il Pro **vale per un solo store**: chi lo compra su Android lo ricompra su Windows. Il prezzo di eventuali funzioni a pagamento future (F18) va deciso di nuovo |
 | Donazioni | Solo nello scenario non commerciale, dopo il commercialista [PC §12, §9.3 domanda 9] | Acquisti facoltativi nell'app e pagina sul sito | Dominio, sito e servizio di pagamento esterno anticipati alla fase di lancio; trattamento fiscale delle donazioni a una persona fisica da chiarire (V-05) |
 | Piattaforme | Solo Android in v1; Windows dopo il Gate 1 se lo chiedono ≥ 3 cori (R-01, R-23) | Android e Windows insieme (DEC 4, 13) | Job Windows in CI; prove su un PC Windows in ogni round con UI; firma e distribuzione del pacchetto pilota (V-08); account Partner Center e certificazione dello Store (V-04); i minuti Actions di Windows costano di più su un repo privato [DA VERIFICARE, V-09] |
 | UX | Solo B "Scaletta" + modello Messa; calendario liturgico in v2 o oltre [PC §3.3, D5] | A, B e C, calendario completo in v1 (DEC 6-7) | Il costo di C è "ALTO" [UX-C §7]: motore del calendario, tabella dei riferimenti delle letture, suggerimenti, storico. Nuova domanda per il legale sulla tabella dei riferimenti (V-11) |
 | UI | Solo "Palco", chiaro e scuro; l'ibrido con Leggio "costa un secondo sistema di temi, in v2"; Vetrata "non compatibile con la v1" [PC §3.4] | Cinque temi, chiaro e scuro, con un unico sistema di token (DEC 8) | Dieci combinazioni da provare su due piattaforme: servono le prove visive in CI (F5). Vetrata diventa realizzabile perché il calendario entra in v1 |
-| Gate 0 | Nessun codice di prodotto prima del 31/01/2027 [PC §5] | Round tecnici in parallelo (DEC 5) | Se il Gate 0 dice "fermarsi", il lavoro tecnico fatto fino ad allora (≈ 16 round) è in parte perso. Il piano lo limita a parti riusabili (§3) |
-| Gate Pilota e date | Gate Pilota 30/06/2027; lancio entro 19/09/2027; Gate 1 09/01/2028; Gate 2 31/05/2028 | — | Gate Pilota **24/10/2027**, lancio **entro il 21/11/2027**, Gate 1 **30/04/2028**, Gate 2 **30/11/2028** (§1.2). Il pilota completo non si può misurare d'estate: i cori sono fermi |
+| Gate 0 | Nessun codice di prodotto prima del 31/01/2027 [PC §5] | Round tecnici in parallelo (DEC 5) | Se il Gate 0 dice "fermarsi", il lavoro tecnico fatto fino ad allora (≈ 12 round) è in parte perso. Il piano lo limita a parti riusabili (§3) |
+| Gate Pilota e date | Gate Pilota 30/06/2027; lancio entro 19/09/2027; Gate 1 09/01/2028; Gate 2 31/05/2028 | — | Ricalcolo del 01/12/2026 con 10 h/settimana (DEC 2): Gate Pilota **27/02/2028**, lancio **entro il 26/03/2028**, Gate 1 **30/11/2028**, Gate 2 **30/04/2029** (§1.2). Il pilota completo non si può misurare d'estate: i cori sono fermi |
 | Metriche dei gate | Solo da Play Console e da un registro volontario, senza SDK (R-27, R-28) | Restano senza SDK di analisi | Si aggiungono le metriche di incasso (pubblicità, Pro, donazioni) dalle console degli store e di AdMob; l'autofinanziamento entra nel Gate 1 [IPOTESI, §1.2] |
 | Lettere d'intento (Gate 0, attività 10) | Condizione per il percorso commerciale | Utili solo per l'opzione diocesana (F17) | Il loro esito non ferma più la v1 |
 
@@ -62,11 +70,11 @@ Stati: **completata** · **in corso** · **da iniziare** · **condizionata** (si
 | ID | Titolo | Stato | Dipende da | Bloccata da | Round |
 |---|---|---|---|---|---|
 | F0 | Ricognizione: valutazione del codice, proposte UX e UI, piano commerciale, collegamento a GitHub | **completata** | — | — | — |
-| G0 | Validazione commerciale e d'uso (Gate 0, lavoro del proprietario, in parallelo) | da iniziare | F0 | Avvio entro il 16/11/2026; copione delle interviste aggiornato a tre modalità, pubblicità e Pro | — (≈ 80 h del proprietario) |
-| F1 | Risanamento del repository e CI verde (build Android e Windows) | **in corso** (ramo `f1/risanamento-ci`, PR) | F0 | Protezione del branch e minuti Actions sul piano GitHub (V-09); workload della macchina locale (proprietario) | 4 |
-| F2 | Nucleo musicale: ChordPro, trasposizione, notazione legata alla lingua, "incolla" | da iniziare | F1 (job core) | Nulla | 3 |
-| F3 | Prove tecniche del Gate 0: leggio su tablet Android e su Windows, import da PDF | in corso (mancano gli esiti delle prove su dispositivo) | F1 (job Android e Windows), F2 | Tablet economico, pedale Bluetooth, PC Windows di prova; 10 libretti PDF reali | 4 |
-| F4 | Sistema di token, cinque temi e componenti | da iniziare | F1 | Installazione della taste-skill (proprietario) | 5 |
+| G0 | Validazione commerciale e d'uso (Gate 0, lavoro del proprietario, in parallelo) | **in corso** (avviato il 18/11/2026) | F0 | Copione delle interviste aggiornato a tre modalità, pubblicità e Pro | — (≈ 80 h del proprietario; ≈ 65 h ancora da fare al 01/12/2026 [IPOTESI]) |
+| F1 | Risanamento del repository e CI verde (build Android e Windows) | **in corso** (prima PR unita l'11/11/2026; lavoro tecnico unito, restano i compiti del proprietario) | F0 | Protezione del branch e minuti Actions sul piano GitHub (V-09); workload della macchina locale (proprietario) | 4 (nessuno da fare) |
+| F2 | Nucleo musicale: ChordPro, trasposizione, notazione legata alla lingua, "incolla" | **completata** | F1 (job core) | Nulla | 3 |
+| F3 | Prove tecniche del Gate 0: leggio su tablet Android e su Windows, import da PDF | **in corso** (round 6-10 uniti, l'ultimo con la PR #11 il 22/11/2026; mancano gli esiti delle prove su dispositivo, vedi [CHIUSURA-F3](verifiche/CHIUSURA-F3.md)) | F1 (job Android e Windows), F2 | Esito delle prove su dispositivo (tablet, PC, misura dei 10 libretti); 10 libretti PDF reali | 4 stimati; 5 fatti, 1 di chiusura da fare |
+| F4 | Sistema di token, cinque temi e componenti | da iniziare | F1 | Nulla: la taste-skill è attiva (verificato il 20/11/2026) | 5 |
 | F5 | Prove visive automatiche (confronto di schermate) in CI | da iniziare | F1, F4 | Cattura su emulatore Android e su Windows nei runner (V-09) | 3 |
 | F6 | Fondamenta: persistenza, impostazioni sul dispositivo, navigazione a tre modalità, libreria | da iniziare | F1, F2; F4 per la UI | Persistenza: nulla. UI: i due temi predefiniti di F4 | 6 |
 | F7 | Leggio e import su Android e Windows (traguardo T1) | da iniziare | F3, F6 | Esito della prova import (G0) | 6 |
@@ -75,7 +83,7 @@ Stati: **completata** · **in corso** · **da iniziare** · **condizionata** (si
 | F10 | Modalità Liturgia: celebrazioni, slot, suggerimenti locali, storico | da iniziare | F8, F9 | Nulla oltre le dipendenze | 4 |
 | F11 | Pubblicità e consenso | da iniziare | F6, F13 (identificativo dell'app) | Account AdMob; V-01, V-02, V-06, V-07 | 3 |
 | F12 | Acquisti in app: Pro e donazioni | da iniziare | F6, F13 | Profilo pagamenti Play, account Partner Center; V-03, V-04, V-05, V-07 | 4 |
-| F13 | Canali di rilascio: Google Play; Windows su GitHub, poi Microsoft Store | da iniziare | F1 (in parallelo a F7-F10) | D10, account Play e Partner Center, segreti; V-04, V-08, V-10 | 5 |
+| F13 | Canali di rilascio: Google Play; Windows su GitHub, poi Microsoft Store | da iniziare | F1 (in parallelo a F7-F10) | Controllo dei marchi su "Accordiamo" prima di impostare l'`ApplicationId`; D10 (tipo di account Play, account Partner Center); segreti; V-04, V-08, V-10 | 5 |
 | F14 | Anteprima ai cori e pilota (Gate Anteprima e Gate Pilota) | da iniziare | Anteprima: F7, F8, F13. Pilota: anche F10, F11, F12 | Cori e ≥ 12 tester (G0); D11 parere legale; V-05; dominio ed email | 6 |
 | F15 | Lancio: Google Play, Microsoft Store, sito con pagina di donazione | da iniziare | F14 | Gate Pilota; D12; posizione fiscale definita; V-03 | 3 |
 | F16 | iPad / iOS | condizionata | F15 | Gate 1 e censimento (iPad > 40%); account Apple e runner macOS | 5-6 |
@@ -88,24 +96,46 @@ Stati: **completata** · **in corso** · **da iniziare** · **condizionata** (si
 | | Piano del 10/11/2026 | Questo piano | Differenza |
 |---|---|---|---|
 | Round della v1 | 34 (F1-F9) | **68** (F1-F15) + **8 di riserva** | **+34 round (+100%)**; +42 (+124%) con la riserva |
-| Ore del proprietario per round [IPOTESI] | 2-4 h | 4-6 h (prove su tablet **e** PC Windows, revisione di PR) | Circa 270-410 h di round fino al lancio, più ≈ 80 h di Gate 0 e ≈ 100 h di pilota e preparazione del lancio |
+| Ore del proprietario per round [IPOTESI] | 2-4 h | 4-6 h (prove su tablet **e** PC Windows, revisione di PR) | Circa 270-410 h di round per tutta la v1. Al 01/12/2026 restano 58 round: ≈ 290 h (232-348 h). In più: ≈ 65 h di Gate 0, ≈ 95 h di marketing [PORT] e ≈ 120 h di pilota, account e preparazione del lancio [IPOTESI] |
+| Valore delle ore del proprietario | — | 50 €/h (DEC 2) | ≈ 640 h dal 01/12/2026 al lancio, cioè ≈ 32.000 € [IPOTESI]. Solo i round restanti: ≈ 14.500 € (11.600-17.400 €) |
 | Fasi della v1 | 9 | 15 | Nuove: token e temi (F4), prove visive (F5), calendario (F9), Liturgia (F10), pubblicità (F11), acquisti (F12). Ampliate: F1, F3, F6, F7, F8, F13 (Windows), F14, F15 |
 
-Il carico medio (≈ 9-11 h/settimana da qui al lancio [IPOTESI]) sta sotto le 15 h dichiarate. Il percorso si allunga meno di quanto cresce il lavoro perché le ore sono di più: da aprile il vincolo non sono più le ore ma il calendario dei cori (§1.2). La riserva di 8 round sta nei mesi estivi.
+Il carico è fisso: 10 h/settimana in tutto (DEC 2), comprese le ore del Gate 0 e del marketing. Il vincolo principale sono le ore. Il calendario dei cori decide poi in quali mesi cadono anteprima, pilota e lancio (§1.2). Con 10 h il lavoro restante chiede circa 16 mesi: il lancio passa dal 21/11/2027 al 26/03/2028. La riserva di 8 round sta tra il Gate Anteprima e il pilota completo (novembre-dicembre 2027). Il margine di ≈ 4 round sta tra gennaio e marzo 2028.
 
 ### 1.2 Gate e traguardi: nuove date
 
-| Tappa | Piano di ieri | Nuova data | Scarto | Cosa si misura |
+Ricalcolo del 01/12/2026 con 10 h/settimana in tutto (DEC 2). Il conto usa i round restanti della tabella delle fasi e 5 h per round, al centro dell'intervallo 4-6 h del §2.2 [IPOTESI].
+
+**Lavoro restante al 01/12/2026:** F3 1 (chiusura), F4 5, F5 3, F6 6, F7 6, F8 6, F9 6, F10 4, F11 3, F12 4, F13 5, F14 6, F15 3 = **58 round**, più **8 di riserva** = **66 round**. Le prove su dispositivo di F3 sono le attività 5 e 6 del Gate 0: le loro ore stanno nelle ore del Gate 0 [IPOTESI].
+
+**Ore disponibili per i round** [IPOTESI salvo le fonti indicate]:
+
+| Periodo | Ore in tutto | Gate 0, marketing, altro lavoro del proprietario | Ore per i round | Round (5 h) |
+|---|---|---|---|---|
+| 01/12/2026 – 31/01/2027 (Natale a metà ore) | ≈ 77 | Gate 0 ≈ 65; marketing ≈ 4 [PORT §5.1] | ≈ 8 | ≈ 1,5 |
+| Febbraio – luglio 2027 (Settimana Santa a metà ore) | ≈ 254 | Marketing ≈ 34 [PORT §5.1]; account, D10, calendari ≈ 26 | ≈ 194 | ≈ 39 |
+| Agosto 2027 (metà ore) | ≈ 22 | Marketing ≈ 6; altro ≈ 5 | ≈ 11 | ≈ 2 |
+| Settembre – dicembre 2027 (Natale a metà ore) | ≈ 167 | Marketing ≈ 24; cori, legale, commercialista, sito ≈ 55 | ≈ 88 | ≈ 17,5 |
+| Gennaio – 26/03/2028 | ≈ 118 | Marketing ≈ 27, con il picco del mese del lancio; pilota e schede ≈ 40 | ≈ 51 | ≈ 10 |
+| **Totale fino al lancio** | **≈ 638** | **≈ 286** | **≈ 352** | **≈ 70** |
+
+Capacità ≈ 70 round contro 66 richiesti: il margine è di ≈ 4 round. Con 6 h per round la capacità scende a ≈ 59 round: copre appena i 58 round senza riserva, e ogni ritardo porta al ripiego. Con 4 h per round la capacità sale a ≈ 88 round.
+
+**Vincoli di calendario** (invariati): l'anteprima e il pilota chiedono cori attivi, quindi non d'estate; non si lancia d'estate né tra l'Avvento e Natale. Con 10 h l'app per l'anteprima (F7, F8, F13 parte 1) è pronta solo a fine giugno 2027: l'anteprima ai cori parte a settembre. Il test chiuso di Play non chiede i cori e si fa a luglio 2027.
+
+**Il lancio entro il 21/11/2027 non regge.** Regge solo se ogni round costa ≈ 4 h, T1 arriva entro metà aprile 2027, l'anteprima si fa a maggio-giugno 2027 e non c'è nessun ritardo. È improbabile: la stima della sessione Portfolio è confermata [PORT §3.3].
+
+| Tappa | Piano dell'11/11/2026 | Nuova data (01/12/2026) | Scarto | Cosa si misura |
 |---|---|---|---|---|
 | **Gate 0** | 31/01/2027 | **31/01/2027** | invariato | Attività di [PC §5], adattate (§3) |
-| **T1** — un canto dal PDF al leggio, trasposto in Do-Re-Mi, suonato con il pedale | 28/02/2027, solo Android | **21/03/2027**, tablet Android **e** PC Windows | +3 settimane | Video dello schermo su entrambe le piattaforme |
-| **Gate Anteprima** (nuovo, DEC 5) | — | Anteprima dal **02/05/2027**; gate il **20/06/2027** | nuovo | ≥ 3 cori usano l'app ≥ 3 domeniche su 4 per 6 settimane (modalità Libreria e Scaletta, Liturgia appena pronta); 0 perdite di dati; ≥ 99,5% di sessioni senza crash; test chiuso Play con ≥ 12 tester per ≥ 14 giorni → richiesta di accesso alla produzione |
-| **Gate Pilota** | 30/06/2027 | **24/10/2027** (pilota completo dal 12/09/2027) | +16 settimane | Soglie di [PC §6.1] con l'app completa (pubblicità, consenso, acquisti in prova), più: nessun avviso di policy AdMob o Play; acquisti provati da capo a fondo su entrambi gli store; parere legale ricevuto; posizione fiscale definita |
-| **Lancio** | entro 19/09/2027 | **entro il 21/11/2027** (Cristo Re), prima dell'Avvento (28/11/2027) | +9 settimane | Produzione su Play con rilascio graduale; pubblicazione sul Microsoft Store |
-| **Gate 1** | 09/01/2028 (misurato in Avvento) | **30/04/2028** (misurato in Quaresima, 01/03-09/04/2028) | +16 settimane | Soglie d'uso di [PC §6.1] più **autofinanziamento** [IPOTESI]: ricavi netti degli ultimi 3 mesi, riportati all'anno, ≥ costi fissi annui (commercialista, dominio, account) |
-| **Gate 2** (opzione diocesana) | 31/05/2028 | **30/11/2028** | +26 settimane | Soglie di [PC §6.1]; apre F17 |
+| **T1** — un canto dal PDF al leggio, trasposto in Do-Re-Mi, suonato con il pedale | 21/03/2027, tablet Android **e** PC Windows | **16/05/2027**, tablet Android **e** PC Windows | +8 settimane | Video dello schermo su entrambe le piattaforme |
+| **Gate Anteprima** (DEC 5) | Anteprima dal 02/05/2027; gate il 20/06/2027 | Test chiuso Play a luglio 2027; anteprima ai cori dal **12/09/2027**; gate il **24/10/2027** | +18 settimane | ≥ 3 cori usano l'app ≥ 3 domeniche su 4 per 6 settimane (modalità Libreria, Scaletta e Liturgia); 0 perdite di dati; ≥ 99,5% di sessioni senza crash; test chiuso Play con ≥ 12 tester per ≥ 14 giorni → richiesta di accesso alla produzione |
+| **Gate Pilota** | 24/10/2027 (pilota completo dal 12/09/2027) | **27/02/2028** (pilota completo dal 09/01 al 20/02/2028) | +18 settimane | Soglie di [PC §6.1] con l'app completa (pubblicità, consenso, acquisti in prova), più: nessun avviso di policy AdMob o Play; acquisti provati da capo a fondo su entrambi gli store; parere legale ricevuto; posizione fiscale definita |
+| **Lancio** | entro il 21/11/2027 (Cristo Re) | **entro il 26/03/2028**, in Quaresima, prima della Settimana Santa (09-16/04/2028) | +18 settimane | Produzione su Play con rilascio graduale; pubblicazione sul Microsoft Store |
+| **Gate 1** | 30/04/2028 (misurato in Quaresima) | **30/11/2028** (misurato da settembre a novembre 2028; l'estate non conta) | +7 mesi | Soglie d'uso di [PC §6.1] più **autofinanziamento** [IPOTESI]: ricavi netti degli ultimi 3 mesi, riportati all'anno, ≥ costi fissi annui (commercialista, dominio, account) |
+| **Gate 2** (opzione diocesana) | 30/11/2028 | **30/04/2029** (misurato in Quaresima, 14/02-29/03/2029) | +5 mesi | Soglie di [PC §6.1]; apre F17 |
 
-Ripiego: se il Gate Pilota manca 1-2 soglie, il lancio passa alla Quaresima 2028 (entro il 27/02/2028) e il Gate 1 al 30/09/2028. Non si lancia d'estate né tra Avvento e Natale.
+Ripiego: se il Gate Pilota manca 1-2 soglie, si ripete il pilota dopo Pasqua 2028 (23/04 – 04/06/2028). Se i round costano ≈ 6 h, il pilota completo si sposta nello stesso periodo. In entrambi i casi il lancio passa a **entro il 24/09/2028**, il Gate 1 al **14/01/2029** (misurato in Avvento 2028) e il Gate 2 al **31/05/2029**. Non si lancia d'estate né tra Avvento e Natale.
 
 ---
 
@@ -123,7 +153,13 @@ Ripiego: se il Gate Pilota manca 1-2 soglie, il lancio passa alla Quaresima 2028
 - **Il proprietario** decide, prova su tablet Android e PC Windows, procura account e segreti. Non scrive codice.
 
 ### 2.2 Unità di misura: il round
-Un **round** parte da un obiettivo scritto e finisce con: PR unita con CI verde, review chiusa, documentazione aggiornata, una prova dimostrabile. **[IPOTESI]** Un round richiede al proprietario 4-6 ore (brief, decisioni, prova su due piattaforme, lettura della PR). Con più di 15 h/settimana: circa **2 round a settimana** fino al 31/01/2027 (il Gate 0 assorbe ≈ 7 h/settimana; 1 round a settimana tra il 21/12 e il 06/01), poi circa **3 round a settimana**, meno nella Settimana Santa e in agosto.
+Un **round** parte da un obiettivo scritto e finisce con: PR unita con CI verde, review chiusa, documentazione aggiornata, una prova dimostrabile. **[IPOTESI]** Un round richiede al proprietario 4-6 ore (brief, decisioni, prova su due piattaforme, lettura della PR). Con 10 h/settimana in tutto (DEC 2), comprese le ore del Gate 0 e del marketing:
+- dal 01/12/2026 al 31/01/2027: circa **1-2 round in tutto**. Il Gate 0 assorbe ≈ 7 h/settimana; tra il 21/12 e il 06/01 le ore sono la metà.
+- da febbraio a luglio 2027: circa **1,5 round a settimana** (≈ 7,5 h per i round, ≈ 2,5 h per marketing e altro lavoro del proprietario).
+- in agosto e nella Settimana Santa: circa **0,5 round a settimana**.
+- da settembre 2027 al lancio: circa **1 round a settimana**, perché crescono il lavoro del pilota e il marketing.
+
+I conti sono nel §1.2.
 
 ### 2.3 Definizione di "finito", valida per ogni fase
 1. CI verde sulla PR e su `main` dopo l'unione, con tutti i controlli bloccanti attivi in quel momento.
@@ -150,16 +186,16 @@ Il Gate 0 (16/11/2026 – 31/01/2027) resta lavoro del proprietario [PC §5], co
 
 | Fase | Prima del 31/01/2027? | Perché il lavoro non si spreca |
 |---|---|---|
-| F1 Risanamento e CI | **Sì, in corso** | Serve in ogni esito |
-| F2 Nucleo musicale | **Sì** | Libreria pura, riusabile |
-| F3 Prove tecniche | **Sì, è parte del Gate 0** | Dà gli esiti delle attività 5 e 6; il disegno e la conversione restano nel nucleo |
-| F4 Token, prima parte (specifica, Leggio chiaro, Palco scuro) | **Sì** | Serve a ogni schermata; gli altri otto dizionari dopo il Gate 0 |
-| F6 Persistenza | **Sì, se restano round** | Serve in ogni scenario [VAL §4.3] |
+| F1 Risanamento e CI | **Sì, lavoro tecnico unito** (restano i compiti del proprietario) | Serve in ogni esito |
+| F2 Nucleo musicale | **Sì, completata** | Libreria pura, riusabile |
+| F3 Prove tecniche | **Sì, è parte del Gate 0** (resta 1 round di chiusura) | Dà gli esiti delle attività 5 e 6; il disegno e la conversione restano nel nucleo |
+| F4 Token, prima parte (specifica, Leggio chiaro, Palco scuro) | **Solo l'inizio** (≈ 0,5 round), se restano ore (DEC 2) | Serve a ogni schermata; il resto a febbraio-marzo 2027 |
+| F6 Persistenza | **No**: a febbraio-aprile 2027 (DEC 2) | Serve in ogni scenario [VAL §4.3] |
 | Il resto | No | Dipende dall'esito del Gate 0 |
 
-**Validazione con l'app in mano** (DEC 5): l'anteprima ai cori parte il **02/05/2027** con le modalità Libreria e Scaletta (Liturgia aggiunta appena F10 è unita) e si chiude con il **Gate Anteprima del 20/06/2027** (F14). Il pilota completo, con pubblicità e acquisti, va dal 12/09 al 24/10/2027.
+**Validazione con l'app in mano** (DEC 5): il test chiuso di Play (≥ 12 tester per ≥ 14 giorni) si fa a luglio 2027, perché non chiede i cori. L'anteprima ai cori parte il **12/09/2027** con le modalità Libreria, Scaletta e Liturgia e si chiude con il **Gate Anteprima del 24/10/2027** (F14). Il pilota completo, con pubblicità e acquisti, va dal 09/01 al 20/02/2028. Con 10 h/settimana l'app per l'anteprima è pronta solo a fine giugno 2027, e d'estate i cori sono fermi (§1.2).
 
-Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta un repository pulito, con CI verde su due piattaforme, un nucleo musicale testato e un sistema di token riusabile.
+Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 12: i 10 round già uniti più la chiusura di F3). Resta un repository pulito, con CI verde su due piattaforme, un nucleo musicale testato e le prove tecniche di F3.
 
 ---
 
@@ -167,7 +203,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 ### F1 — Risanamento del repository e CI verde (build Android e Windows)
 
-**Stato.** **In corso** sul ramo `f1/risanamento-ci`, con pull request, affidata a un altro agente. Il contenuto definitivo è quello della PR; qui si riporta il perimetro concordato.
+**Stato.** **In corso**: la prima PR è unita dall'11/11/2026 e il lavoro tecnico è su `main`. Restano i compiti del proprietario: protezione del branch, minuti Actions (V-09), workload della macchina locale. Qui si riporta il perimetro concordato.
 
 **Obiettivo.** Rendere il repository onesto, compilabile ovunque e verificato da una CI verde, su Android e Windows, prima di scrivere qualsiasi funzione.
 
@@ -277,7 +313,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 4. Cambio di tema a runtime con `DynamicResource`; impostazioni "tema per il chiaro", "tema per lo scuro" e "aspetto" (chiaro, scuro, come il sistema) **[IPOTESI]**; predefiniti Leggio chiaro e Palco scuro.
 5. Caratteri: Literata, Source Sans 3, Atkinson Hyperlegible Next e Mono, IBM Plex Sans e Mono, Bricolage Grotesque, Figtree, Barlow nelle tre larghezze (circa 30 file, tutti OFL), registrati con alias separati per peso [UI-1 §Fattibilità]; un solo set di icone al tratto come font.
 6. Il pittore della riga accordi di F3 legge i token e le varianti di disegno.
-7. Ordine: prima Leggio chiaro e Palco scuro (prima del Gate 0), poi gli altri otto dizionari.
+7. Ordine: prima Leggio chiaro e Palco scuro (inizio prima del Gate 0, il resto a febbraio 2027), poi gli altri otto dizionari.
 
 **Riuso / rifare / eliminare.** Riusa le tavole dei token e le misure di contrasto delle cinque proposte, senza rifarle. Elimina le emoji usate come icone [UI-1].
 
@@ -285,7 +321,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Dipendenze.** F1. Il pittore di F3 per il punto 6.
 
-**Dal proprietario.** Installare la taste-skill prima del round; scegliere il set di icone (Phosphor o Lucide) e, se serve, il ritornello per ciascun tema [UI decisione 3].
+**Dal proprietario.** La taste-skill è già attiva (20/11/2026). Scegliere il set di icone (Phosphor o Lucide) e, se serve, il ritornello per ciascun tema [UI decisione 3].
 
 **Criteri di accettazione.**
 - Test dei contrasti su tutte le coppie di testo delle 10 combinazioni: ≥ 4,5:1 ovunque; **≥ 7:1 per liriche e accordi nelle schermate di lettura e nel Palco** [PC R-16]. Dove una proposta resta sotto (accordi di Spartito chiaro 6,39:1 [UI-3]; accordi di Analogico chiaro 5,89:1 [UI-5]), la specifica corregge il valore del token, senza rifare la proposta.
@@ -295,7 +331,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Rischi.** Le varianti di forma (pastiglie, tasti a doppio strato, ombre) moltiplicano il lavoro dei componenti [UI-4, UI-5]; peso dei caratteri; temi che divergono e rompono il principio "un tema è un insieme di valori".
 
-**Dimensione.** 5 round (3 prima del Gate 0, 2 dopo).
+**Dimensione.** 5 round (con DEC 2: ≈ 0,5 prima del Gate 0, il resto a febbraio-marzo 2027).
 
 ---
 
@@ -334,7 +370,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 **Risultato dimostrabile.** Sul tablet e sul PC: al primo avvio si sceglie la modalità; si crea un canto incollando il testo, lo si ritrova dalla ricerca; si cambia modalità (la navigazione cambia senza riavvio) e tema; si installa una build più nuova con una migrazione: dati e impostazioni ci sono ancora e il backup pre-migrazione esiste.
 
 **Contenuto principale.**
-1. **Persistenza** (anticipabile prima del Gate 0): un solo DbContext; un solo set di migrazioni EF; `Migrate()` atteso all'avvio; niente `EnsureCreated`; nessuna eccezione ingoiata; seed dei momenti idempotente; **backup automatico prima di ogni migrazione** e ripristino guidato [PC R-08, R-09]; DbContext a vita breve [VAL §4.3]. Percorsi dei dati corretti sia per Android sia per Windows (pacchettizzato e non).
+1. **Persistenza** (con DEC 2 non più prima del Gate 0): un solo DbContext; un solo set di migrazioni EF; `Migrate()` atteso all'avvio; niente `EnsureCreated`; nessuna eccezione ingoiata; seed dei momenti idempotente; **backup automatico prima di ogni migrazione** e ripristino guidato [PC R-08, R-09]; DbContext a vita breve [VAL §4.3]. Percorsi dei dati corretti sia per Android sia per Windows (pacchettizzato e non).
 2. **Modello dati comune alle tre modalità**: canto; raccolta/repertorio (senza data); scaletta (con data, voci con scelte della sera); celebrazione (scaletta legata a un giorno liturgico, riempita in F10). Un solo motore, tre presentazioni [UX-B §2].
 3. Test su SQLite reale e test di aggiornamento tra versioni [PC R-10].
 4. ViewModel in una libreria `net10.0` senza MAUI, testati nel job core **[IPOTESI]**.
@@ -363,7 +399,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Rischi.** Migrazioni su dati reali [PC rischio 3]; tre navigazioni che divergono nel tempo (mitigazione: pagine condivise, Shell sottili); percorsi dei dati diversi tra pacchetto pilota e Store su Windows (vedi F13).
 
-**Dimensione.** 6 round (2 anticipabili prima del Gate 0).
+**Dimensione.** 6 round (con DEC 2 nessuno prima del Gate 0).
 
 ---
 
@@ -371,7 +407,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Obiettivo.** Portare un canto vero da un PDF vero al leggio, trasposto e suonato con il pedale, su entrambe le piattaforme.
 
-**Risultato dimostrabile.** **T1, entro il 21/03/2027**: sul tablet economico e sul PC si importa un canto dal libretto PDF della parrocchia, lo si corregge nella revisione affiancata, lo si traspone in Do-Re-Mi con capotasto e lo si suona in Palco girando pagina con il pedale. Ripiego: senza OCR, entro il 18/04/2027.
+**Risultato dimostrabile.** **T1, entro il 16/05/2027** (era il 21/03/2027; ricalcolo con DEC 2): sul tablet economico e sul PC si importa un canto dal libretto PDF della parrocchia, lo si corregge nella revisione affiancata, lo si traspone in Do-Re-Mi con capotasto e lo si suona in Palco girando pagina con il pedale. Ripiego: senza OCR, entro il 13/06/2027.
 
 **Contenuto principale.**
 1. Schermata canzone con il controllo di F3, guidato dai token e dalle varianti di disegno di F4: accordi sopra il testo, ritornello secondo il tema, tonalità originale visibile, trasposizione, capotasto, modalità **Chitarra / Tastiera / Solo testo** [PC R-14].
@@ -514,7 +550,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Richieste del prompt coperte.** P28 (consenso e dati personali), in parte; funzione di DEC 10-11.
 
-**Dipendenze.** F6 (schermate e flag), F13 (app registrata). Da completare prima del pilota completo (12/09/2027).
+**Dipendenze.** F6 (schermate e flag), F13 (app registrata). Da completare prima del pilota completo (09/01/2028).
 
 **Dal proprietario.** Account AdMob collegato al profilo pagamenti; unità pubblicitarie; impostazioni di blocco delle categorie; esito di V-01, V-02, V-06.
 
@@ -564,17 +600,17 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Obiettivo.** Pubblicare ogni versione esclusivamente tramite CI, su due canali: Play (test interno → chiuso → produzione) e Windows (pacchetto su GitHub durante il pilota, Microsoft Store al lancio) (DEC 13, 15).
 
-**Risultato dimostrabile.** Un tag `v0.x.y` su `main` produce in CI un AAB firmato caricato sulla traccia interna di Play e un pacchetto Windows allegato a una release GitHub scaricabile dai cori; da luglio lo stesso tag produce anche un MSIX inviato al Microsoft Store.
+**Risultato dimostrabile.** Un tag `v0.x.y` su `main` produce in CI un AAB firmato caricato sulla traccia interna di Play e un pacchetto Windows allegato a una release GitHub scaricabile dai cori; dall'autunno 2027 lo stesso tag produce anche un MSIX inviato al Microsoft Store.
 
 **Contenuto principale.**
-- **Parte 1 (marzo 2027)**:
-  1. Nome e `ApplicationId` definitivi [PC R-17], decisi con D10.
+- **Parte 1 (giugno 2027)**:
+  1. Nome **Accordiamo** e `ApplicationId` `it.accordiamo.app` [PC R-17] (D10, §0), impostati nel progetto MAUI solo dopo il controllo dei marchi. L'`ApplicationId` non cambia più dopo la prima pubblicazione su Play. Codice, soluzione e repository restano "AppCanzoniere".
   2. AAB in Release, Play App Signing, chiave di caricamento nei segreti [PC R-18]; `versionCode` automatico; livello di API e pagine da 16 KB come richiesti da Play [PC R-19, V-10].
   3. Caricamento sulla traccia interna via API con account di servizio [PC R-37]; ambiente GitHub con approvazione manuale.
   4. Pacchetto Windows del pilota: **[IPOTESI] MSIX firmato, installabile in sideload**, pubblicato in una release GitHub; firma e visibilità da decidere con V-08 e D12 (un repo privato non rende le release scaricabili ai cori: serve un repo pubblico di sole release oppure un'altra sede).
   5. Prova di fumo in CI su emulatore Android e su Windows: installazione, avvio a freddo, apertura di un canto.
-- **Parte 2 (aprile-luglio 2027)**:
-  6. Test chiuso Play con ≥ 12 tester per ≥ 14 giorni [PC R-20, N1], durante l'anteprima.
+- **Parte 2 (luglio-dicembre 2027)**:
+  6. Test chiuso Play con ≥ 12 tester per ≥ 14 giorni [PC R-20, N1], a luglio 2027, prima dell'anteprima ai cori.
   7. App prenotata in Partner Center; MSIX per lo Store (firmato dallo Store), invio da CI **[IPOTESI: strumento a riga di comando del Microsoft Store o API di invio; V-04]**; pubblico privato dello Store per il pilota completo, se disponibile (V-04).
   8. **Passaggio dal pacchetto pilota allo Store**: identità del pacchetto diversa → dati in una cartella diversa; procedura con backup e ripristino di F8, scritta e provata.
   9. Blocco delle promozioni in produzione da venerdì a domenica su entrambi i canali [PC R-21]; note di rilascio in italiano (Haiku).
@@ -604,12 +640,12 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 **Obiettivo.** Validare con l'app in mano ai cori (DEC 5) e renderla pubblicabile: legale, misurabile, senza perdite di dati, con pubblicità e acquisti verificati.
 
 **Risultato dimostrabile.**
-- **Gate Anteprima, 20/06/2027**: ≥ 3 cori usano l'app ≥ 3 domeniche su 4 per 6 settimane; 0 perdite di dati; ≥ 99,5% di sessioni senza crash su Play; ≥ 12 tester per ≥ 14 giorni e accesso alla produzione richiesto; note di ogni coro sulle tre modalità.
-- **Gate Pilota, 24/10/2027**: soglie di [PC §6.1] misurate dal 12/09 al 17/10/2027 con l'app completa, più i criteri del §1.2.
+- **Gate Anteprima, 24/10/2027**: ≥ 3 cori usano l'app ≥ 3 domeniche su 4 per 6 settimane; 0 perdite di dati; ≥ 99,5% di sessioni senza crash su Play; ≥ 12 tester per ≥ 14 giorni e accesso alla produzione richiesto; note di ogni coro sulle tre modalità.
+- **Gate Pilota, 27/02/2028**: soglie di [PC §6.1] misurate dal 09/01 al 20/02/2028 con l'app completa, più i criteri del §1.2.
 
 **Contenuto principale.**
-1. **Anteprima** (02/05 – 20/06/2027): test chiuso Play e pacchetto Windows da GitHub; modalità Libreria e Scaletta, poi Liturgia; annunci di prova; nessun aggiornamento da venerdì a domenica; correzioni settimanali.
-2. **Pilota completo** (12/09 – 24/10/2027): pubblicità con consenso, acquisti con tester delle licenze; Windows tramite pubblico privato dello Store se disponibile (V-04), altrimenti pacchetto GitHub senza acquisti.
+1. **Anteprima** (12/09 – 24/10/2027), dopo il test chiuso Play di luglio 2027: pacchetto Windows da GitHub; modalità Libreria, Scaletta e Liturgia; annunci di prova; nessun aggiornamento da venerdì a domenica; correzioni settimanali.
+2. **Pilota completo** (09/01 – 20/02/2028): pubblicità con consenso, acquisti con tester delle licenze; Windows tramite pubblico privato dello Store se disponibile (V-04), altrimenti pacchetto GitHub senza acquisti.
 3. Schermate legali: Termini, informativa privacy **con pubblicità, consenso e acquisti**, stato legale dei canti, dichiarazioni già introdotte in F7 e F8 [PC §3.2 righe 23-24].
 4. Nucleo di 20-40 canti di dominio pubblico verificati e documentati [PC §3.3].
 5. "Informazioni": versione e ID anonimo del dispositivo [PC R-30, R-32].
@@ -628,7 +664,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Criteri di accettazione.** Soglie dei due gate; **zero perdite di dati** (ogni segnalazione blocca il rilascio successivo) [PC §9.1 rischio 3]; scheda "Sicurezza dei dati" e informativa coerenti con AdMob e acquisti; nessun avviso di policy aperto su Play, AdMob o Partner Center; test di aggiornamento verdi.
 
-**Rischi.** Cori che abbandonano; minori nei cori giovani con pubblicità e consenso [PC rischio 11]; parere legale che chiede modifiche; pilota estivo inutile (per questo il pilota completo è a settembre).
+**Rischi.** Cori che abbandonano; minori nei cori giovani con pubblicità e consenso [PC rischio 11]; parere legale che chiede modifiche; pilota estivo inutile (per questo l'anteprima parte a settembre 2027 e il pilota completo è a gennaio-febbraio 2028).
 
 **Dimensione.** 6 round (3 nell'anteprima, 3 nel pilota completo).
 
@@ -638,7 +674,7 @@ Se il Gate 0 dice **fermarsi**: si chiude dopo i round in corso (≈ 16). Resta 
 
 **Obiettivo.** Pubblicare la v1 gratuita, con pubblicità, Pro e donazioni, su Google Play e sul Microsoft Store, con un'assistenza sostenibile.
 
-**Risultato dimostrabile.** Entro il 21/11/2027 l'app è in produzione su Play (rilascio graduale 10% → 50% → 100% dalla CI, mai nel fine settimana) e pubblicata sul Microsoft Store; il sito del progetto ha informativa, termini, segnalazioni e la pagina di donazione.
+**Risultato dimostrabile.** Entro il 26/03/2028 (era il 21/11/2027; ricalcolo con DEC 2, §1.2) l'app è in produzione su Play (rilascio graduale 10% → 50% → 100% dalla CI, mai nel fine settimana) e pubblicata sul Microsoft Store; il sito del progetto ha informativa, termini, segnalazioni e la pagina di donazione.
 
 **Contenuto principale.** Schede degli store in italiano (parole chiave, screenshot con soli canti propri o di dominio pubblico, frase "suonare sarà sempre gratis" [PC §7.3], indicazione "contiene annunci" e "acquisti in app"); classificazione dei contenuti su entrambi gli store; dichiarazione di "trader" se dovuta (V-05); promozione graduale; monitoraggio di Android vitals e dei rapporti dello Store; unità pubblicitarie reali attive; **sito con dominio e pagina di donazione** con servizio di pagamento esterno scelto dal proprietario (DEC 12), **senza collegamento dall'app** salvo esito positivo di V-03; FAQ e 3 video; procedura di segnalazione dei diritti [PC R-30].
 
@@ -664,8 +700,8 @@ Si dettagliano quando scatta il gate indicato.
 
 | ID | Obiettivo | Si apre quando | Contenuto principale | Riuso | Dal proprietario | Round |
 |---|---|---|---|---|---|---|
-| **F16** iPad / iOS | Portare l'app su iPad | Gate 1 (30/04/2028) e censimento con iPad > 40% (D9) | TFM iOS; tasti per piattaforma; acquisti con App Store; pubblicità con lo stesso SDK se disponibile; job CI con runner macOS e firma | Codice condiviso di F2-F12; token e temi di F4 | Account Apple Developer (99 $/anno), certificati nei segreti | 5-6 |
-| **F17** Piano Coro e licenza diocesana | Opzione commerciale verso parrocchie e diocesi (DEC 1): sincronizzare **solo la scaletta** | Gate 2 (30/11/2028), D13, D14 | Backend piccolo senza testi [PC R-06]; account solo per i responsabili adulti [PC R-29]; codici di attivazione [PC R-25]; obblighi DSA [PC R-31]; hosting UE; eventuale versione senza pubblicità per i cori della diocesi | Dal backend congelato solo idee e pezzi isolati [VAL §4.3, §4.5] | Hosting, secondo parere legale (≈ 800 €), contratti | 8-10 |
+| **F16** iPad / iOS | Portare l'app su iPad | Gate 1 (30/11/2028) e censimento con iPad > 40% (D9) | TFM iOS; tasti per piattaforma; acquisti con App Store; pubblicità con lo stesso SDK se disponibile; job CI con runner macOS e firma | Codice condiviso di F2-F12; token e temi di F4 | Account Apple Developer (99 $/anno), certificati nei segreti | 5-6 |
+| **F17** Piano Coro e licenza diocesana | Opzione commerciale verso parrocchie e diocesi (DEC 1): sincronizzare **solo la scaletta** | Gate 2 (30/04/2029), D13, D14 | Backend piccolo senza testi [PC R-06]; account solo per i responsabili adulti [PC R-29]; codici di attivazione [PC R-25]; obblighi DSA [PC R-31]; hosting UE; eventuale versione senza pubblicità per i cori della diocesi | Dal backend congelato solo idee e pezzi isolati [VAL §4.3, §4.5] | Hosting, secondo parere legale (≈ 800 €), contratti | 8-10 |
 | **F18** Nuove funzioni a pagamento | Funzioni che fanno risparmiare tempo (import in blocco, stampa ed export PDF della scaletta, backup automatico) | D15, Gate 2, richieste di ≥ 3 cori | Prezzo e rapporto con il Pro da decidere (§0.1) | Billing di F12 | — | 4-6 |
 | **F19** Estensioni di contenuto | Ampliare uso e pubblico | Gate 1 e richieste esplicite | Rito ambrosiano (se richiesto, DEC 7); note degli accordi per pianoforte; allegati MP3 e PDF; pianificatore a settimane su Windows [UX-C §2]; profili per più cori; raccolte a regole locali; indice liturgico pubblico senza testi | Motore di F9, scalette di F8 | Fonti per il calendario ambrosiano | 3-10 secondo la scelta |
 
@@ -708,7 +744,7 @@ I rischi di [PC §9.1] restano validi. Si aggiungono:
 | N9 | **Dipendenze di terze parti per .NET 10** (pubblicità, consenso, billing, OCR) non aggiornate | Media / Alto | V-07 prima di F3 e F11; interfacce che permettono di cambiare libreria |
 | N10 | **Costo della CI** su repo privato con emulatore e Windows | Media / Medio | V-09; matrice ridotta nelle PR |
 
-**Proposta di linea di taglio** (serve una nuova decisione del proprietario; si usa solo se T1 slitta oltre il 18/04/2027 o il Gate Anteprima oltre il 18/07/2027), nell'ordine: (1) due pagine affiancate su tablet e Windows; (2) OCR delle scansioni (resta PDF testuale + incolla); (3) storico e "Duplica" della modalità Liturgia; (4) interfaccia inglese; (5) temi Vetrata e Analogico rinviati a un aggiornamento dopo il lancio.
+**Proposta di linea di taglio** (serve una nuova decisione del proprietario; si usa solo se T1 slitta oltre il 13/06/2027 o il Gate Anteprima oltre il 21/11/2027), nell'ordine: (1) due pagine affiancate su tablet e Windows; (2) OCR delle scansioni (resta PDF testuale + incolla); (3) storico e "Duplica" della modalità Liturgia; (4) interfaccia inglese; (5) temi Vetrata e Analogico rinviati a un aggiornamento dopo il lancio.
 
 ---
 
@@ -788,20 +824,22 @@ Le richieste del prompt sul **formato della risposta** (domande, architettura, m
 
 ## 10. Calendario di riferimento
 
-Con più di 15 h/settimana (DEC 2) e la capacità del §2.2. I numeri tra parentesi sono round.
+Ricalcolo del 01/12/2026: 10 h/settimana in tutto (DEC 2), capacità del §2.2, 5 h per round [IPOTESI]. I numeri tra parentesi sono round.
 
 | Periodo | Capacità | Tecnica | Traguardi | Proprietario |
 |---|---|---|---|---|
-| 11/11/2026 – 31/01/2027 | ≈ 16 | F1 (4, in corso), F2 (3), F3 (4), F4 prima parte (3: specifica, Leggio chiaro, Palco scuro), F6 persistenza (2) | **Gate 0** 31/01 | Attività del Gate 0; taste-skill; tablet, pedale, PC Windows; commercialista; V-07, V-09 |
-| Febbraio 2027 | 12 | F4 resto (2), F5 (3), F6 resto (4), F9 motore (3) | — | D10 entro il 28/02; calendari di riferimento per F9 |
-| Marzo 2027 (Settimana Santa 21-28/03) | ≈ 12 | F7 (6), F13 parte 1 (3), F9 tabella (3) | **T1** entro il 21/03 | Account Play e segreti; V-08, V-10; D12 per la sede delle release |
-| Aprile 2027 | 12 | F8 (6), F10 (4), F13 parte 2: test chiuso (2) | Anteprima dal 02/05 | Cori e ≥ 12 tester; account AdMob e Partner Center |
-| Maggio – giugno 2027 | ≈ 10 + riserva | F11 (3), F12 (4), F14 anteprima (3) | **Gate Anteprima** 20/06 | V-01-V-06; profili pagamenti; incarico al legale |
-| Luglio – agosto 2027 | riserva (≈ 8) | Correzioni dall'anteprima; invio di prova allo Store; schermate legali | Nessun rilascio in agosto | Parere legale; partita IVA se indicata (V-05); dominio e sito |
-| Settembre – ottobre 2027 | 3 | F14 pilota completo (3) | **Gate Pilota** 24/10 | Cori pilota, note settimanali, 3 video |
-| Novembre 2027 | 3 | F15 (3) | **Lancio** entro il 21/11 | Schede, pagina di donazione, presenza in 1-2 corsi diocesani |
+| 11/11/2026 – 30/11/2026 (fatto) | — | F1 (lavoro tecnico unito), F2 (completata), F3 round 6-10 | — | Avvio del Gate 0 (18/11) |
+| 01/12/2026 – 31/01/2027 (Natale a metà ore) | ≈ 1,5 | F3 chiusura (1), F4 inizio (0,5) | **Gate 0** 31/01 | Attività del Gate 0 (≈ 65 h), con le prove su dispositivo di F3; taste-skill; commercialista; V-07, V-09; controllo dei marchi su "Accordiamo" (sessione Portfolio, dicembre) |
+| Febbraio – marzo 2027 (Settimana Santa 21-28/03) | ≈ 12 | F4 resto (4,5), F5 (3), F6 (4,5) | — | D10 (account) entro il 28/02 |
+| Aprile – 16/05/2027 | ≈ 9 | F6 resto (1,5), F7 (6), F8 inizio (1,5) | **T1** entro il 16/05 | Prova in chiesa; 5 canti importati per piattaforma |
+| 17/05 – luglio 2027 | ≈ 18 | F8 resto (4,5), F13 parte 1 (3), F9 (6), F10 (4), F13 parte 2: test chiuso (0,5) | Test chiuso Play a luglio | Account Play e segreti; ≥ 12 tester; calendari di riferimento per F9; V-08, V-10; D12 per la sede delle release |
+| Agosto 2027 (metà ore) | ≈ 2 | F11 inizio (1), F13 parte 2 (1) | Nessun rilascio in agosto | Incarico al legale; dominio |
+| Settembre – ottobre 2027 | ≈ 9 | F14 anteprima (3), F11 resto (2), F12 (4) | Anteprima dal 12/09; **Gate Anteprima** 24/10 | Cori dell'anteprima; account AdMob e Partner Center; profili pagamenti; V-01-V-06 |
+| Novembre – dicembre 2027 (Natale a metà ore) | ≈ 8,5 | F13 parte 2 resto (0,5); riserva (8): correzioni dall'anteprima, invio di prova allo Store, schermate legali | — | Parere legale; partita IVA se indicata (V-05); sito |
+| Gennaio – febbraio 2028 | ≈ 8 | F14 pilota completo (3), F15 (2); margine (3) | Pilota 09/01-20/02; **Gate Pilota** 27/02 | Cori pilota, note settimanali, 3 video |
+| 01/03 – 26/03/2028 | ≈ 2 | F15 resto (1); margine (1) | **Lancio** entro il 26/03 | Schede, pagina di donazione, presenza in 1-2 corsi diocesani; picco del marketing (≈ 15 h) |
 
-Totale: 68 round più 8 di riserva. **[IPOTESI]** Se le ore reali misurate nel Gate 0 sono vicine a 15 e non oltre, la capacità da febbraio scende a circa 2,5 round a settimana: la riserva estiva si consuma e il lancio resta possibile entro il 21/11/2027 solo senza altri ritardi; altrimenti vale il ripiego della Quaresima 2028 (§1.2).
+Totale: 58 round restanti al 01/12/2026 più 8 di riserva, contro una capacità di ≈ 70 round fino al lancio. **[IPOTESI]** Con 6 h per round la capacità scende a ≈ 59 round: la riserva sparisce e vale il ripiego del §1.2 (lancio entro il 24/09/2028). Con 4 h per round il lancio del 21/11/2027 torna possibile solo con T1 a metà aprile e l'anteprima a maggio-giugno 2027, senza ritardi: il piano non lo usa.
 
 ---
 

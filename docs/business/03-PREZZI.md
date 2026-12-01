@@ -3,7 +3,16 @@
 Data: 10 novembre 2026. Autore: Pricing Analyst (agente).
 Documenti di base: `docs/business/01-RICERCA-MERCATO.md` (citato **[R §x]**, fonti **[Sn]**), `docs/business/02-STRATEGIA.md` (citato **[STR §x]**, fonti **[Tn]**), `docs/PROMPT-INIZIALE.md` (elenco funzioni). Fonti nuove di questo documento: **[Pn]**, elenco in fondo.
 
+> **Revisione del 01/12/2026.** DEC 10 di `docs/FASI.md` (§0) fissa il Pro a **4,99 € una tantum al lancio**. Questo prezzo **sostituisce la raccomandazione di 7,99 €** del piano commerciale. Sostituisce anche l'analisi di questo documento (Pro a 9,99 €, lancio a 6,99 €), che resta come storia e porta la dicitura "superata". Il nuovo modello è questo:
+> - l'app è gratuita, con pubblicità e donazioni volontarie;
+> - il Pro toglie la pubblicità, non blocca nessuna funzione e vale per un solo store (nessun account);
+> - la promessa pubblica è "mai pubblicità sul canto né durante la scaletta", al posto di "nessuna pubblicità".
+>
+> L'ora del proprietario vale 50 € (decisione del 29/11/2026): il costo del supporto (§3.2, §3.3, §7.3) e il valore del tempo (§6.4) sono ricalcolati. Le proiezioni di ricavo (§6) non includono pubblicità, Pro a 4,99 € e donazioni: sono **[DA RICALCOLARE]**.
+
 **Come leggere il documento**
+- **[SUPERATA]**: analisi del 10/11/2026 che DEC 10 ha sostituito. Resta come storia.
+- **[DA RICALCOLARE]**: cifra costruita sulle ipotesi precedenti a DEC 10-12.
 - **[VERIFICATO]**: controllato oggi su una fonte primaria (sito del produttore, pagina ufficiale dello store).
 - **[FONTE SECONDARIA]**: trovato su aggregatori, stampa o siti di monitoraggio prezzi; ordine di grandezza affidabile, cifra esatta da ricontrollare.
 - **[IPOTESI]**: mio calcolo o stima, con le premesse scritte.
@@ -15,6 +24,21 @@ Nessuna cifra di questo documento è una consulenza fiscale o legale.
 
 ## 0. Raccomandazione in una pagina
 
+### 0.1 Raccomandazione in vigore (01/12/2026, DEC 10-12)
+
+| Decisione | In vigore | Note |
+|---|---|---|
+| **App** | Gratuita, con pubblicità e donazioni volontarie. Nessuna quota sui canti | La pubblicità sta solo negli elenchi e nelle schermate di gestione, più un annuncio all'apertura. Mai su canto, Palco o scaletta aperta (DEC 11) |
+| **Pro** | **4,99 €** una tantum al lancio. Toglie la pubblicità. Nessuna funzione bloccata. Vale per un solo store: senza account, chi lo compra su Android lo ricompra su Windows | Sostituisce i 7,99 € del piano commerciale e i 9,99 € di questo documento |
+| **Netto per vendita del Pro** | 4,99 ÷ 1,22 × 0,85 ≈ **3,48 €** (IVA 22%, commissione 15%) [IPOTESI, §1.3] | Prima: 6,96 € a 9,99 € |
+| **Supporto** | A 50 €/h, un acquirente che chiede più di circa 4 minuti di assistenza azzera il margine sul tempo (3,48 € ÷ 50 €/h × 60) | Servono FAQ e video; il Pro non può avere supporto dedicato |
+| **Donazioni** | Acquisti facoltativi nell'app con il sistema dello store; pagina sul sito. Nessun link dall'app alla pagina esterna finché le regole degli store non sono verificate (DEC 12) | Trattamento fiscale da chiarire con un commercialista prima del lancio |
+| **Canali di pagamento** | Acquisti in app su Google Play e Microsoft Store al lancio | Consenso per la pubblicità; posizione fiscale chiarita prima del lancio (DEC 10) |
+| **Piano Coro, licenza diocesana, prezzo fondatore** | Invariati (§4): condizionati al Gate 2 | Funzioni nuove a pagamento future (F18): prezzo da decidere di nuovo |
+| **Ricavi netti stimati** | **[DA RICALCOLARE]**: mancano dati su resa della pubblicità, conversione al Pro a 4,99 € e donazioni | Non invento cifre |
+
+### 0.2 Raccomandazione del 10/11/2026 **[SUPERATA]** sul Pro, sulla quota e sulla pubblicità
+
 | Decisione | Raccomandazione | Fascia |
 |---|---|---|
 | **Versione gratuita** | Tutto ciò che serve a **suonare** è gratuito e senza scadenza: lettura, trasposizione, Do-Re-Mi, Modalità Palco, scalette della Messa, condivisione con QR. Limite: **30 canti propri** (creati o importati); i canti ricevuti dal coro e quelli di dominio pubblico non contano. Nessuna pubblicità | Quota da testare tra 20 e 50 |
@@ -25,7 +49,7 @@ Nessuna cifra di questo documento è una consulenza fiscale o legale.
 | **Diocesi** | Sconto del 20% alle parrocchie di una diocesi convenzionata; licenza diocesana in blocco a 25 €/coro/anno (minimo 20 cori) fatturata alla diocesi | — |
 | **Canali di pagamento** | Pro: solo tramite store. Piano Coro: abbonamento in app **e** fattura alla parrocchia fuori dall'app (vincoli in §4.4) | — |
 
-**Ricavi netti stimati** (dopo IVA e commissioni, prima delle imposte sul reddito):
+**Ricavi netti stimati** (dopo IVA e commissioni, prima delle imposte sul reddito) **[SUPERATI, DA RICALCOLARE]**: costruiti con Pro a 9,99 € e senza pubblicità né donazioni.
 
 | Scenario | 12 mesi | 24 mesi | 36 mesi | Cumulato 36 mesi |
 |---|---|---|---|---|
@@ -116,9 +140,11 @@ Il modello in sé (una tantum per il singolo, annuale per il gruppo) **regge ai 
 - **Convince a pagare** (Pro): **volume** (tutto il repertorio della parrocchia), **tempo risparmiato** (libretto intero importato in una volta, stampa delle scalette), **attrezzatura** (pedale).
 - **Convince a pagare in modo ricorrente** (Piano Coro): **coordinare un gruppo** (scalette e repertorio sincronizzati per tutti i membri).
 - **Mai a pagamento**: nulla che possa bloccare un canto durante la Messa. Una scadenza o un limite che scatta la domenica mattina distrugge la fiducia e le recensioni.
-- **Mai pubblicità**: contesto liturgico, presenza di minori nei cori, e i ricavi pubblicitari di un'app da poche migliaia di utenti sono trascurabili [IPOTESI].
+- **Mai pubblicità** **[SUPERATA da DEC 10-11]**: contesto liturgico, presenza di minori nei cori, e i ricavi pubblicitari di un'app da poche migliaia di utenti sono trascurabili [IPOTESI]. In vigore: pubblicità solo negli elenchi e nelle schermate di gestione, più un annuncio all'apertura; **mai pubblicità sul canto né durante la scaletta**.
 
-### 2.2 Tabella funzione per funzione
+### 2.2 Tabella funzione per funzione **[SUPERATA da DEC 10]**
+
+> Il confine gratis/Pro di questa tabella (quota di 30 canti, Pro a 9,99 €, pedali e stampa in Pro) è del 10/11/2026. Con DEC 10 il Pro toglie solo la pubblicità e non blocca funzioni. Le funzioni indicate come "Pro" qui diventano candidate per le funzioni nuove a pagamento future (F18), a prezzo da decidere. La tabella resta come storia.
 
 | Funzione | Gratis | Pro (9,99 €) | Piano Coro | Motivo |
 |---|---|---|---|---|
@@ -158,9 +184,11 @@ Senza backend non si può collegare un acquisto Google a una licenza Microsoft. 
 
 ---
 
-## 3. Prezzo dello sblocco Pro
+## 3. Prezzo dello sblocco Pro **[SUPERATO da DEC 10]**
 
-### 3.1 Raccomandazione
+> Questo capitolo è del 10/11/2026 e propone 9,99 € (lancio 6,99 €). In vigore: **Pro a 4,99 €** (§0.1). L'analisi resta come storia. Il costo del supporto è ricalcolato a 50 €/h (decisione del 29/11/2026); i margini della tabella §3.3 sono ricalcolati con questo valore.
+
+### 3.1 Raccomandazione **[SUPERATA]**
 
 | | Valore |
 |---|---|
@@ -172,7 +200,7 @@ Senza backend non si può collegare un acquisto Google a una licenza Microsoft. 
 
 ### 3.2 Ragionamento
 
-**Costo** (pilastro 1). Costo variabile diretto quasi nullo: OCR sul dispositivo, nessun server. Il vero costo unitario è il **supporto**: con 6,96 € netti, ogni acquirente che richiede più di 14 minuti di assistenza (a 30 €/ora) azzera il margine sul tempo [IPOTESI]. Servono FAQ, video brevi e procedure automatiche. Il prezzo non deve scendere sotto gli 8 € se il supporto medio supera i 5 minuti per acquirente (§3.3).
+**Costo** (pilastro 1). Costo variabile diretto quasi nullo: OCR sul dispositivo, nessun server. Il vero costo unitario è il **supporto**: con 6,96 € netti, ogni acquirente che richiede più di 8 minuti di assistenza (a 50 €/ora) azzera il margine sul tempo [IPOTESI]. Con il Pro a 4,99 € il limite scende a circa 4 minuti (§0.1). Servono FAQ, video brevi e procedure automatiche. Il prezzo non deve scendere sotto gli 8 € se il supporto medio supera i 5 minuti per acquirente (§3.3).
 
 **Concorrenti** (pilastro 2). Ancore: SongbookPro ~7 $, MobileSheets 15,99 $, LinkeSOFT 9,99–14,99 $, forScore 24,99 $. 9,99 € sta nella fascia bassa-media del leggio specializzato. Sotto c'è solo l'ancora italiana dei 1,79–1,99 € di "Canti", che però è un archivio di testi, non uno strumento.
 
@@ -182,17 +210,17 @@ Senza backend non si può collegare un acquisto Google a una licenza Microsoft. 
 
 ### 3.3 Analisi di sensibilità (±20%)
 
-Base: 1.000 installazioni, conversione del 4% a 9,99 €. Due ipotesi di elasticità della conversione al prezzo: **-0,8** (pubblico che sceglie per valore) e **-1,5** (pubblico molto sensibile). Supporto stimato in 2 € per acquirente (4 minuti a 30 €/ora) [IPOTESI].
+Base: 1.000 installazioni, conversione del 4% a 9,99 €. Due ipotesi di elasticità della conversione al prezzo: **-0,8** (pubblico che sceglie per valore) e **-1,5** (pubblico molto sensibile). Supporto stimato in 3,33 € per acquirente (4 minuti a 50 €/ora; prima 2 € a 30 €/ora) [IPOTESI]. Il margine è ricalcolato (ricavo netto meno 3,33 € per acquirente).
 
 | Prezzo | Netto unitario | Conversione (e = -0,8 / -1,5) | Ricavo netto per 1.000 installazioni | Margine dopo il supporto | Note |
 |---|---|---|---|---|---|
-| 7,99 € (-20%) | 5,57 € | 4,64% / 5,20% | 258 € / 289 € | 166 € / 185 € | Più utenti, margine minimo per ora di supporto |
-| 8,99 € (-10%) | 6,26 € | 4,32% / 4,60% | 271 € / 288 € | 184 € / 196 € | |
-| **9,99 € (racc.)** | **6,96 €** | **4,00%** | **278 €** | **198 €** | **Il risultato peggiore tra le due ipotesi è il più alto** |
-| 10,99 € (+10%) | 7,66 € | 3,68% / 3,40% | 282 € / 260 € | 208 € / 192 € | |
-| 11,99 € (+20%) | 8,35 € | 3,36% / 2,80% | 281 € / 234 € | 213 € / 178 € | Sopra la soglia dei 10 €: rischio reale con elasticità alta |
+| 7,99 € (-20%) | 5,57 € | 4,64% / 5,20% | 258 € / 289 € | 104 € / 116 € | Più utenti, margine minimo per ora di supporto |
+| 8,99 € (-10%) | 6,26 € | 4,32% / 4,60% | 271 € / 288 € | 127 € / 135 € | |
+| **9,99 € (racc. del 10/11/2026, superata)** | **6,96 €** | **4,00%** | **278 €** | **145 €** | Con 50 €/h il risultato peggiore tra le due ipotesi è 145 € contro 147 € a 10,99 €: la curva resta piatta |
+| 10,99 € (+10%) | 7,66 € | 3,68% / 3,40% | 282 € / 260 € | 159 € / 147 € | |
+| 11,99 € (+20%) | 8,35 € | 3,36% / 2,80% | 281 € / 234 € | 169 € / 140 € | Sopra la soglia dei 10 €: rischio reale con elasticità alta |
 
-**Lettura**: la curva è **piatta** tra 8,99 e 10,99 € (±5%). Il prezzo del Pro non è la leva principale; contano il volume di installazioni e la quota gratuita. 9,99 € è la scelta più robusta: massimizza il risultato peggiore tra le due ipotesi di elasticità.
+**Lettura** (storica, aggiornata al supporto a 50 €/h): la curva è **piatta** tra 8,99 e 10,99 € (±5%). Il prezzo del Pro non è la leva principale; contano il volume di installazioni e la quota gratuita. Con il Pro a 4,99 € (DEC 10) la curva non è più in vigore: il netto di 3,48 € lascia poco margine al supporto (§0.1).
 
 ### 3.4 Prezzi per paese
 
@@ -333,7 +361,9 @@ Nelle interviste va testato anche 59 € (§7.1).
 
 ---
 
-## 6. Proiezione dei ricavi netti a 12, 24 e 36 mesi
+## 6. Proiezione dei ricavi netti a 12, 24 e 36 mesi **[SUPERATA, DA RICALCOLARE]**
+
+> Le proiezioni di questo capitolo sono del 10/11/2026: Pro a 9,99 € (lancio 6,99 €), quota di 30 canti, nessuna pubblicità, nessuna donazione. Con DEC 10-12 il Pro costa 4,99 € (netto 3,48 €), esiste dal lancio e toglie la pubblicità. Mancano dati su resa della pubblicità, conversione e donazioni: non invento cifre. Il capitolo resta come storia. Solo il valore del tempo (§6.4) è ricalcolato a 50 €/h.
 
 ### 6.1 Ipotesi esplicite
 
@@ -413,13 +443,16 @@ Nelle interviste va testato anche 59 € (§7.1).
 | Commercialista | 400–800 €/anno (uso 600 €) |
 | **Cumulato 36 mesi dopo fisco e commercialista** | Prudente (solo Pro): **≈ −1,7 K€**. Base: **≈ +0,5 K€**. Favorevole: **≈ +10 K€** |
 | Pareggio "solo Pro" con commercialista | ≈ 97 vendite Pro l'anno: raggiunto solo nello scenario base dall'anno 2 e nel favorevole |
-| Valore del tempo (10 ore/mese a 30 €/ora ≈ 3,6 K€/anno [STR §3.3]) | Coperto solo nello scenario favorevole all'anno 3 |
+| Valore del tempo: 10 ore/mese a 50 €/ora = 6 K€/anno (ipotesi di [STR §3.3], prima a 30 €/ora ≈ 3,6 K€/anno) | Coperto solo nello scenario favorevole all'anno 3 (margine +10,9 K€ prima delle imposte, ≈ +8,6 K€ dopo il 21%) |
+| Valore del tempo con il budget attuale: 10 ore/settimana (compresi Gate 0 e marketing) a 50 €/ora ≈ 26 K€/anno | Non coperto in nessuno scenario di questo documento (decisione del 29/11/2026) |
 
 **Conseguenza pratica**: il costo fisso fiscale (partita IVA e commercialista) è il primo ostacolo al pareggio, prima di hosting e legale. Va chiarito con il commercialista **prima** della prima vendita, insieme al momento giusto per aprire la partita IVA.
 
 ---
 
-## 7. Come verificare il prezzo prima di investire
+## 7. Come verificare il prezzo prima di investire **[SUPERATA per i prezzi del Pro; i metodi restano validi]**
+
+> I prezzi del Pro citati in questo capitolo (6,99 €, 9,99 €, 11,99 €) sono superati da DEC 10 (Pro a 4,99 €). I metodi di verifica restano validi. Il preordine rimborsabile (domanda 13) va riletto con la posizione fiscale chiarita prima di incassare.
 
 ### 7.1 Domande per le interviste (Gate 0)
 
@@ -466,7 +499,7 @@ Servono almeno 30 risposte per una curva leggibile; con 15–20 interviste è so
 | Recensioni | Il prezzo è citato nelle recensioni negative | Nessuna menzione del prezzo, valutazione ≥ 4,5 |
 | Rimborsi Play | > 5% delle vendite | — |
 | Piano Coro | Rinnovo < 70%; trattative su ogni fattura | Le parrocchie pagano senza discutere; richiesta di più membri o gruppi |
-| Supporto | — | Tempo di supporto per acquirente > 14 minuti (il margine sul tempo si annulla) |
+| Supporto | — | Tempo di supporto per acquirente > 8 minuti a 9,99 € (> 4 minuti al Pro a 4,99 €): il margine sul tempo si annulla, a 50 €/h |
 
 **Revisione dei prezzi**:
 - Indicatori ogni mese.
@@ -476,7 +509,9 @@ Servono almeno 30 risposte per una curva leggibile; con 15–20 interviste è so
 
 ---
 
-## 8. Differenze rispetto alla strategia (02-STRATEGIA)
+## 8. Differenze rispetto alla strategia (02-STRATEGIA) **[SUPERATA da DEC 10 per quota, pedali, backup e Pro]**
+
+> Le righe "Limiti della versione gratuita" e "Pedali" proponevano una quota di 30 canti e il pedale in Pro. Con DEC 10 il Pro toglie solo la pubblicità e nessuna funzione è bloccata. Restano valide le righe su Gate 2, disponibilità a pagare dei cori e costi.
 
 | Tema | Strategia | Proposta | Motivo con i numeri |
 |---|---|---|---|

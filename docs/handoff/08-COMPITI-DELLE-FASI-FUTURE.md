@@ -2,7 +2,7 @@
 
 Questo documento dice cosa fai tu prima e dopo ogni fase del progetto, da F4 a F15. Dice anche cosa succede per le fasi condizionate, da F16 a F19.
 
-Stato al 20/11/2026.
+Stato al 01/12/2026. Il calendario è quello di `docs/FASI.md` §1.2 e §10 (ricalcolo del 01/12/2026, 10 h a settimana).
 
 Fonti:
 - `ROADMAP.md` (tabella delle fasi, colonna "Bloccata da").
@@ -21,14 +21,14 @@ ATTENZIONE: la sezione 11 di `docs/FASI.md` ("Ordine dei prossimi tre round") è
 | F4 Token, cinque temi, componenti | Scegli Phosphor o Lucide. Conferma lo stile del ritornello per tema | Prova il catalogo dei componenti su tablet e PC, nei due temi predefiniti | Scelta delle icone (tua) |
 | F5 Prove visive in CI | Verifica i minuti di emulatore e Windows sul piano GitHub | Apri una PR di prova che cambia un colore. Controlla che la CI fallisca | V-09 (minuti e runner) |
 | F6 Persistenza, impostazioni, tre modalità, libreria | Raccogli 20-30 canti propri. Tieni pronti tablet e PC | Prova l'aggiornamento con migrazione su tablet e PC | Nulla per la persistenza. I due temi di F4 per la UI |
-| F7 Leggio e import (T1, 21/03/2027) | Prova in chiesa con poca luce. Cronometra 5 canti per piattaforma. Conferma il pedale | Video del T1 su tablet e PC. Prova import e rete spenta | Esito della prova import (Gate 0, attività 5) |
+| F7 Leggio e import (T1, 16/05/2027) | Prova in chiesa con poca luce. Cronometra 5 canti per piattaforma. Conferma il pedale | Video del T1 su tablet e PC. Prova import e rete spenta | Esito della prova import (Gate 0, attività 5) |
 | F8 Scalette, condivisione, backup | Due dispositivi Android e il PC. Una scaletta reale | Prova in parrocchia: QR, file, backup da Android a Windows e viceversa | Nulla oltre le dipendenze |
 | F9 Calendario liturgico | Procurati un calendario ufficiale per 2026-2028. Chiedi al legale (V-11) | Controllo a campione di 30 giorni contro il calendario ufficiale | Calendari di riferimento (tuoi); V-11 |
 | F10 Modalità Liturgia | Elenco dei momenti della Messa senza canto da inserire | Due domeniche nella tua parrocchia. Annota i problemi | Nulla oltre le dipendenze |
 | F11 Pubblicità e consenso | Account AdMob. Unità pubblicitarie. Categorie bloccate. Esito di V-01, V-02, V-06 | Prova su tablet: consenso prima degli annunci; nessun annuncio su canto e Palco | Account AdMob; V-01, V-02, V-06, V-07 |
 | F12 Acquisti in app (Pro, donazioni) | Profilo dei pagamenti su Google e Microsoft. Prodotti nelle console. Tester delle licenze | Acquisto di prova su Google Play. Ripristino. Donazione di prova | Profilo pagamenti; V-03, V-04, V-05 |
 | F13 Canali di rilascio | D10 (entro 28/02/2027). Account Play. Segreti. Tester (12 o più). Decisione D12 | Installa la build di Play dal tablet. Installa il pacchetto Windows senza aiuto | D10; account Play e Partner Center; segreti; V-04, V-08, V-10 |
-| F14 Anteprima e pilota | Almeno 3 cori. Ambasciatore. Parere legale (D11). Dominio ed email. Canti di dominio pubblico | Note settimanali dei cori. Verifica dei gate il 20/06/2027 e il 24/10/2027 | Cori e 12 tester (Gate 0); D11; V-05; dominio ed email |
+| F14 Anteprima e pilota | Almeno 3 cori. Ambasciatore. Parere legale (D11). Dominio ed email. Canti di dominio pubblico | Note settimanali dei cori. Verifica dei gate il 24/10/2027 e il 27/02/2028 | Cori e 12 tester (Gate 0); D11; V-05; dominio ed email |
 | F15 Lancio | Testi delle schede e video. Dominio e servizio per le donazioni. Dichiarazioni fiscali. Corsi diocesani | Controllo dei rilasci graduali e delle schede dello store | Gate Pilota; D12; posizione fiscale; V-03 |
 | F16 iPad e iOS (condizionata) | Account Apple (99 $ all'anno). Runner macOS | [DA VERIFICARE: definito quando la fase si apre] | Gate 1; censimento con iPad oltre 40% |
 | F17 Piano Coro e licenza diocesana (condizionata) | Hosting. Secondo parere legale (≈ 800 €). Contratti | [DA VERIFICARE: definito quando la fase si apre] | Gate 2; D13; D14 |
@@ -77,7 +77,7 @@ Prima di chiudere la fase, esegui la verifica dei criteri. Non chiudere con CRIT
 
 ### F4 — Token, cinque temi, componenti
 
-**Quando arriva:** Dopo l'unione della PR di F1 su `main`, con CI verde. La prima parte si fa prima del Gate 0 (3 round). Il resto a febbraio 2027 (2 round).
+**Quando arriva:** Dopo l'unione della PR di F1 su `main`, con CI verde. Gennaio – marzo 2027 (5 round).
 
 **Blocca:** Scelta del set di icone (tua).
 
@@ -125,7 +125,7 @@ Ramo f4/token-temi. Una PR. Test prima del codice. Review Opus xhigh.
 
 ### F5 — Prove visive automatiche in CI
 
-**Quando arriva:** Dopo F4 (catalogo dei componenti). Febbraio 2027 (3 round).
+**Quando arriva:** Dopo F4 (catalogo dei componenti). Febbraio – marzo 2027 (3 round).
 
 **Blocca:** Minuti e runner di CI (V-09).
 
@@ -202,9 +202,9 @@ Ramo f6/fondamenta. Una PR. Test prima del codice, su SQLite reale. Review Opus 
 
 ---
 
-### F7 — Leggio e import (traguardo T1, 21/03/2027)
+### F7 — Leggio e import (traguardo T1, 16/05/2027)
 
-**Quando arriva:** Dopo F3 (prove tecniche) e F6. Dipende anche dall'esito del Gate 0, attività 5. Marzo 2027 (6 round).
+**Quando arriva:** Dopo F3 (prove tecniche) e F6. Dipende anche dall'esito del Gate 0, attività 5. Aprile – maggio 2027 (6 round).
 
 **Blocca:** Esito della prova import (Gate 0, attività 5).
 
@@ -239,14 +239,14 @@ Ramo f6/fondamenta. Una PR. Test prima del codice, su SQLite reale. Review Opus 
 
 **Risultato atteso:** T1 su tablet e PC, con video. Import funzionante senza rete.
 
-**Ripiego:** Se T1 slitta oltre il 18/04/2027, il T1 si fa senza OCR (`FASI.md` F7).
+**Ripiego:** Se T1 slitta oltre il 16/05/2027, il T1 si fa senza OCR (`FASI.md` F7).
 
 **Cosa riportare:** "F7 T1: tablet OK/KO; PC OK/KO; video: nome file. Import: tablet X minuti medi, sì Y su 5; PC X minuti medi, sì Y su 5. Rete spenta: OK/KO."
 
 **Prompt:**
 
 ```
-Round F7 (leggio e import, T1 entro il 21/03/2027). Leggi docs/FASI.md, sezione 4, F7.
+Round F7 (leggio e import, T1 entro il 16/05/2027). Leggi docs/FASI.md, sezione 4, F7.
 Esito del Gate 0, attività 5: [OCR nella v1 / senza OCR / import fuori dalla v1].
 Ramo f7/leggio-import. Una PR. Test prima del codice, con fixture PDF in tests/. Review Opus xhigh.
 Nessuna richiesta di rete durante import e lettura.
@@ -256,7 +256,7 @@ Nessuna richiesta di rete durante import e lettura.
 
 ### F8 — Scalette, repertori, condivisione, backup
 
-**Quando arriva:** Dopo F6 e F7. Aprile 2027 (6 round).
+**Quando arriva:** Dopo F6 e F7. Maggio – giugno 2027 (6 round).
 
 **Blocca:** Nulla oltre le dipendenze.
 
@@ -296,7 +296,7 @@ Ramo f8/scalette-condivisione. Una PR. Test prima del codice, incluso il riprist
 
 ### F9 — Calendario liturgico
 
-**Quando arriva:** Dopo F1 e F2 (F2 è già completata). Può andare in parallelo a F6-F8. Il motore è a febbraio 2027; la tabella dei riferimenti a marzo 2027 (6 round).
+**Quando arriva:** Dopo F1 e F2 (F2 è già completata). Può andare in parallelo a F6-F8. Il motore è a giugno 2027; la tabella dei riferimenti a luglio 2027 (6 round).
 
 **Blocca:** Calendari di riferimento per i test (tuoi). V-11 (parere del legale).
 
@@ -332,7 +332,7 @@ Test sugli anni ufficiali. Fonte per ogni voce. Ramo f9/calendario. Una PR. Revi
 
 ### F10 — Modalità Liturgia
 
-**Quando arriva:** Dopo F8 e F9. Aprile 2027 (4 round).
+**Quando arriva:** Dopo F8 e F9. Luglio 2027 (4 round).
 
 **Blocca:** Nulla oltre le dipendenze.
 
@@ -366,7 +366,7 @@ Celebrazioni con slot per momento. Suggerimenti locali, senza AI e senza rete. R
 
 ### F11 — Pubblicità e consenso
 
-**Quando arriva:** Dopo F6 e F13 (identificativo dell'app, da marzo 2027). Maggio-giugno 2027 (3 round). Va completata prima del pilota (12/09/2027).
+**Quando arriva:** Dopo F6 e F13 (identificativo dell'app, da giugno 2027). Agosto – ottobre 2027 (3 round). Va completata prima del pilota completo (09/01/2028).
 
 **Blocca:** Account AdMob; V-01, V-02, V-06, V-07.
 
@@ -411,7 +411,7 @@ Ramo f11/pubblicita. Una PR. Test prima del codice. Review Opus xhigh.
 
 ### F12 — Acquisti in app (Pro e donazioni)
 
-**Quando arriva:** Dopo F6 e F13. Aprile-maggio 2027 (4 round).
+**Quando arriva:** Dopo F6 e F13. Settembre – ottobre 2027 (4 round).
 
 **Blocca:** Profilo dei pagamenti su Google e Microsoft; V-03, V-04, V-05.
 
@@ -454,11 +454,11 @@ Ramo f12/acquisti. Una PR. Test prima del codice. Review Opus xhigh.
 
 ### F13 — Canali di rilascio
 
-**Quando arriva:** Dopo F1. Si sviluppa in parallelo a F7-F10. Parte 1 a marzo 2027; parte 2 da aprile a luglio 2027.
+**Quando arriva:** Dopo F1. Si sviluppa in parallelo a F7-F10. Parte 1 a giugno 2027; parte 2 da luglio a dicembre 2027.
 
 **Blocca:** D10; account Play e Partner Center; segreti; V-04, V-08, V-10.
 
-**Prima del round (parte 1, entro marzo 2027):**
+**Prima del round (parte 1, entro giugno 2027):**
 
 1. Prendi la decisione D10 (nome, `ApplicationId`, tipo di account). Scadenza: 28/02/2027.
 2. Apri l'account Google Play Console, come account personale. Costo: 25 $. Verifica dell'identità.
@@ -469,7 +469,7 @@ Ramo f12/acquisti. Una PR. Test prima del codice. Review Opus xhigh.
 7. Decidi D12: dove pubblicare le release Windows del pilota (vedi `07-VERIFICHE-ESTERNE-E-PROFESSIONISTI.md`, sezione 6, V-08).
 8. Se scegli un certificato per il pacchetto pilota, procuralo (V-08).
 
-**Prima del round (parte 2, da aprile):**
+**Prima del round (parte 2, da luglio):**
 
 1. Apri l'account Microsoft Partner Center, dopo la risposta del commercialista (domanda 6). Vedi `07-VERIFICHE-ESTERNE-E-PROFESSIONISTI.md`, sezione 5.
 2. Prenota l'app in Partner Center.
@@ -510,8 +510,8 @@ Ramo f13/rilascio. Una PR. Test prima del codice. Review Opus xhigh.
 ### F14 — Anteprima ai cori e pilota
 
 **Quando arriva:**
-- Anteprima: dopo F7, F8 e F13 parte 1. Inizia il 02/05/2027. Gate Anteprima il 20/06/2027.
-- Pilota completo: dopo F10, F11, F12 e F13 parte 2. Va dal 12/09/2027. Gate Pilota il 24/10/2027.
+- Anteprima: dopo F7, F8 e F13 parte 1. Inizia il 12/09/2027. Gate Anteprima il 24/10/2027.
+- Pilota completo: dopo F10, F11, F12 e F13 parte 2. Va dal 09/01/2028 al 20/02/2028. Gate Pilota il 27/02/2028.
 
 **Blocca:** Cori e 12 tester (Gate 0, attività 11); parere legale (D11); V-05; dominio ed email.
 
@@ -529,7 +529,7 @@ Ramo f13/rilascio. Una PR. Test prima del codice. Review Opus xhigh.
 1. Ogni settimana, chiedi a ogni coro una nota breve. Riporta le note all'agente.
 2. Non chiedere aggiornamenti da venerdì a domenica.
 
-**Gate Anteprima (20/06/2027). Controllo:**
+**Gate Anteprima (24/10/2027). Controllo:**
 
 - Almeno 3 cori usano l'app per almeno 3 domeniche su 4, per 6 settimane.
 - Zero perdite di dati.
@@ -537,7 +537,7 @@ Ramo f13/rilascio. Una PR. Test prima del codice. Review Opus xhigh.
 - Almeno 12 tester per almeno 14 giorni. L'accesso alla produzione è richiesto.
 - Ogni coro ha lasciato una nota sulle tre modalità.
 
-**Gate Pilota (24/10/2027). Controllo:** Le stesse soglie, con l'app completa (pubblicità, consenso, acquisti in prova). Più:
+**Gate Pilota (27/02/2028). Controllo:** Le stesse soglie, con l'app completa (pubblicità, consenso, acquisti in prova). Più:
 - Nessun avviso di policy aperto su Play, AdMob o Partner Center.
 - Acquisti provati su entrambi gli store.
 - Parere legale ricevuto.
@@ -559,7 +559,7 @@ Ramo f14/anteprima-pilota. Una PR. Test prima del codice. Review Opus xhigh.
 
 ### F15 — Lancio
 
-**Quando arriva:** Dopo F14 (Gate Pilota superato). Novembre 2027 (3 round). Lancio entro il 21/11/2027.
+**Quando arriva:** Dopo F14 (Gate Pilota superato). Gennaio – marzo 2028 (3 round). Lancio entro il 26/03/2028.
 
 **Blocca:** Gate Pilota; D12; posizione fiscale definita; V-03.
 
@@ -580,7 +580,7 @@ Ramo f14/anteprima-pilota. Una PR. Test prima del codice. Review Opus xhigh.
 4. Controlla il sito: informativa, termini, segnalazioni e pagina di donazione.
 5. Controlla che l'app non contenga un collegamento alla pagina di donazione. Il collegamento resta spento finché V-03 non è positivo.
 
-**Risultato atteso:** App in produzione su Play e pubblicata sul Microsoft Store entro il 21/11/2027. Sito pubblicato.
+**Risultato atteso:** App in produzione su Play e pubblicata sul Microsoft Store entro il 26/03/2028. Sito pubblicato.
 
 **Cosa riportare:** "F15: Play in produzione: sì/no, percentuale; Microsoft Store: sì/no; sito: OK/KO; collegamento esterno assente: sì/no."
 
@@ -599,13 +599,13 @@ Ramo f15/lancio. Una PR. Test prima del codice, incluso il test del blocco del f
 Queste fasi si aprono solo se scatta il gate indicato. Non prepararle ora.
 
 **F16 — iPad e iOS.**
-- Quando si apre: Gate 1 (30/04/2028), e il censimento mostra più del 40% di iPad.
+- Quando si apre: Gate 1 (30/11/2028), e il censimento mostra più del 40% di iPad.
 - Prima del round: account Apple Developer (99 $ all'anno). Certificati nei segreti. Runner macOS.
 - Dopo il round: [DA VERIFICARE: la prova si definisce quando la fase si apre].
 - Blocca: Gate 1; account Apple; runner macOS.
 
 **F17 — Piano Coro e licenza diocesana.**
-- Quando si apre: Gate 2 (30/11/2028), D13 e D14.
+- Quando si apre: Gate 2 (30/04/2029), D13 e D14.
 - Prima del round: hosting in UE. Secondo parere legale (≈ 800 €). Contratti. Partita IVA aperta.
 - Dopo il round: [DA VERIFICARE: la prova si definisce quando la fase si apre].
 - Blocca: Gate 2; D13; D14; secondo parere legale.
@@ -640,4 +640,4 @@ Questi punti non coincidono nelle fonti. Decidi tu, poi riporta la decisione all
 2. **Ordine dei round.** `docs/FASI.md` §11 parte da F2 e F3. È vecchio. Il prossimo round si sceglie dalle dipendenze della sezione 1.
 3. **Numero del round.** Il round 8 è l'ultimo nel repository (`docs/PIANO-ROUND-8.md`). Non è scritto il numero del prossimo round.
 4. **taste-skill.** Il 11/11/2026 non risultava attiva. Il 20/11/2026 è attiva: punto chiuso.
-5. **Data di D12.** Decidi entro marzo 2027 (`FASI.md` §10). `05-PIANO-COMMERCIALE.md` §11 dice 30/06/2027. Vedi `07-VERIFICHE-ESTERNE-E-PROFESSIONISTI.md`, sezione 7.
+5. **Data di D12.** Decidi entro luglio 2027 (`FASI.md` §10). `05-PIANO-COMMERCIALE.md` §11 dice 30/06/2027. Vedi `07-VERIFICHE-ESTERNE-E-PROFESSIONISTI.md`, sezione 7.
